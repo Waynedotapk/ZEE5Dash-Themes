@@ -1,0 +1,92 @@
+{
+    "schemaVersion":  1,
+    "generatedAt":  "2026-12-31T09:49:54Z",
+    "registryRepo":  "Waynedotapk/ZEE5Dash-Themes",
+    "themes":  [
+                   {
+                       "installId":  "hot.waynedotapk.solar_eclipse",
+                       "id":  "solar_eclipse",
+                       "name":  "Solar Eclipse",
+                       "shortTag":  "ECLIPSE",
+                       "subtitle":  "Astra × Wayne feat. Gemini Neon · 7 档变色日蚀与光轨公路 · 动态内圈满刻度 · 回收极光 · 加宽通透歌词",
+                       "description":  "Astra × Wayne feat. Gemini Neon · 7 档变色日蚀与光轨公路 · 动态内圈满刻度 · 回收极光 · 加宽通透歌词",
+                       "author":  "Astra \u0026 Waynedotapk",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.0.1",
+                       "minAppVersion":  "1.8.0",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "scifi",
+                                    "eclipse",
+                                    "dial",
+                                    "weather",
+                                    "gear",
+                                    "music"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/solar_eclipse",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "SolarEclipseTheme.swift",
+                       "entry":  "drawSolarEclipseTheme",
+                       "nitroEntry":  "drawSolarEclipseNitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  277360,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  true,
+                                            "usesGear":  true,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "bg.webp",
+                                         "sha256":  "b90ffa3b65ee13d5e67b50d406fbba607e846a9df8fec7b8c6c19e6825c48299",
+                                         "size":  44578
+                                     },
+                                     {
+                                         "path":  "bg_amber.webp",
+                                         "sha256":  "e64ec4b2329082b87e1a5a20f05871b53430e9f777cdccbf8d8a0d4052ebc2ad",
+                                         "size":  42262
+                                     },
+                                     {
+                                         "path":  "bg_cyan.webp",
+                                         "sha256":  "4231a1c6ecb4c16a7de13e4a54be73db851d878ca11926a3f84fddf79073ba1f",
+                                         "size":  42608
+                                     },
+                                     {
+                                         "path":  "bg_lime.webp",
+                                         "sha256":  "066d15c264fc16d489ca801b65fe4d60decd5198dc2ae4f2feeb0c91d02af6b1",
+                                         "size":  42268
+                                     },
+                                     {
+                                         "path":  "bg_mint.webp",
+                                         "sha256":  "65fc756231f9dac9ab98f30234a7b4434f8386d8746094800733f7cc42759852",
+                                         "size":  42494
+                                     },
+                                     {
+                                         "path":  "bg_neutral.webp",
+                                         "sha256":  "ae9fc3f730518fbae916c34e7783927ece50ac27f8ff99b603a5aa8af0774715",
+                                         "size":  34454
+                                     },
+                                     {
+                                         "path":  "SolarEclipseTheme.swift",
+                                         "sha256":  "e943755bf358a2fb4e24f65a41d997257926799257d11ccd21c095ce1a9ed795",
+                                         "size":  27739
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "99fc3c61203b9e132938a92dd4ca0459eb10a66673ca45af938de05cd7172171",
+                                         "size":  957
+                                     }
+                                 ]
+                   }
+               ]
+}
