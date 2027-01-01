@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "ae5i_chroma_shift",
+  "version": "1.0.0",
+  "minAppVersion": "1.8.16",
+  "name": "AE5i Chroma Shift",
+  "shortTag": "CHROMA",
+  "subtitle": "Wayne feat. Gemini Neon · 实车三合一速度×档位切机位 · 7 档纯血小米车漆 · 60 FPS 双轮真转 · 追尾小仪表画中画",
+  "author": "Waynedotapk & Gemini Neon",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": ["all"],
+  "screens": ["all"],
+  "tags": ["ae5i", "xiaomi", "gear", "wheels", "weather", "music", "custom"],
+  "entry": "drawAE5iChromaShiftTheme",
+  "nitroEntry": "drawAE5iChromaShiftNitro",
+  "nitroOpaqueTakeover": false,
+  "entryFile": "AE5iChromaShiftTheme.swift",
+  "assets": [
+    "vf_p.webp",
+    "vf_h.webp",
+    "vf_1.webp",
+    "vf_2.webp",
+    "vf_3.webp",
+    "vf_s.webp",
+    "rp_1.webp",
+    "rp_2.webp",
+    "rp_3.webp",
+    "mt_s.webp",
+    "mt_r.webp",
+    "preview.webp"
+  ],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": true,
+    "usesGear": true,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

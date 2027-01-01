@@ -1,8 +1,124 @@
 {
     "schemaVersion":  1,
-    "generatedAt":  "2026-12-31T09:49:54Z",
+    "generatedAt":  "2027-01-01T05:29:11Z",
     "registryRepo":  "Waynedotapk/ZEE5Dash-Themes",
     "themes":  [
+                   {
+                       "installId":  "hot.waynedotapk.ae5i_chroma_shift",
+                       "id":  "ae5i_chroma_shift",
+                       "name":  "AE5i Chroma Shift",
+                       "shortTag":  "CHROMA",
+                       "subtitle":  "Wayne feat. Gemini Neon · 实车三合一速度×档位切机位 · 7 档纯血小米车漆 · 60 FPS 双轮真转 · 追尾小仪表画中画",
+                       "description":  "Wayne feat. Gemini Neon · 实车三合一速度×档位切机位 · 7 档纯血小米车漆 · 60 FPS 双轮真转 · 追尾小仪表画中画",
+                       "author":  "Waynedotapk \u0026 Gemini Neon",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.0.0",
+                       "minAppVersion":  "1.8.16",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "ae5i",
+                                    "xiaomi",
+                                    "gear",
+                                    "wheels",
+                                    "weather",
+                                    "music",
+                                    "custom"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/ae5i_chroma_shift",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "AE5iChromaShiftTheme.swift",
+                       "entry":  "drawAE5iChromaShiftTheme",
+                       "nitroEntry":  "drawAE5iChromaShiftNitro",
+                       "previewPath":  "preview.webp",
+                       "packageSizeBytes":  315711,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  true,
+                                            "usesGear":  true,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "AE5iChromaShiftTheme.swift",
+                                         "sha256":  "73d0259f126b5d2ef3bc63e99c1d0e787ae3b194e0a9a826d3b3ad45f245845d",
+                                         "size":  39721
+                                     },
+                                     {
+                                         "path":  "mt_r.webp",
+                                         "sha256":  "0f6664e524fa2b777b02fd1b4e44f37b931193c08696aae7cab60b0c65619e1e",
+                                         "size":  46756
+                                     },
+                                     {
+                                         "path":  "mt_s.webp",
+                                         "sha256":  "9061f43773b040bcb99ee6993bc64bf0a115ebf6d386f650e85ed7bcc446d103",
+                                         "size":  48610
+                                     },
+                                     {
+                                         "path":  "preview.webp",
+                                         "sha256":  "be63c8125a309a16afbc5615342725aa6866e02c49d7fb731bf056b90336637b",
+                                         "size":  23546
+                                     },
+                                     {
+                                         "path":  "rp_1.webp",
+                                         "sha256":  "e75b1cbce0c2b8fba660d43f0ef15d80479db72cf79eb389701e1a9e89a5ef4b",
+                                         "size":  23676
+                                     },
+                                     {
+                                         "path":  "rp_2.webp",
+                                         "sha256":  "5da369c8f04f08544032f25d1009947f21b8a7230b097eea4f0fc16727857af1",
+                                         "size":  23634
+                                     },
+                                     {
+                                         "path":  "rp_3.webp",
+                                         "sha256":  "be63c8125a309a16afbc5615342725aa6866e02c49d7fb731bf056b90336637b",
+                                         "size":  23546
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "7ce4d16b7927c3ec7f1a800167897d9531d69d8d7e91faa6042cd74449b5f614",
+                                         "size":  1118
+                                     },
+                                     {
+                                         "path":  "vf_1.webp",
+                                         "sha256":  "1761566d28358b6773cd33a80b8587cbfe61024822492213e412b13c9004b858",
+                                         "size":  14176
+                                     },
+                                     {
+                                         "path":  "vf_2.webp",
+                                         "sha256":  "0c81d4f9c8a594efd5b7a4f5a46789a99e837cf76ea33b56fc9a92f923170c53",
+                                         "size":  13926
+                                     },
+                                     {
+                                         "path":  "vf_3.webp",
+                                         "sha256":  "6fb5d2b23d330baabf533aeb5c19c24092c61a0e976436c1b3192584c7cd7460",
+                                         "size":  13952
+                                     },
+                                     {
+                                         "path":  "vf_h.webp",
+                                         "sha256":  "e6e40223a62afc2a124d6a36f1e8904c2fe67b5727126005dca2a3cac742ba01",
+                                         "size":  13844
+                                     },
+                                     {
+                                         "path":  "vf_p.webp",
+                                         "sha256":  "8e0990978610e70256f860947538b1080fee7752e7a81af4da3ece05b09fdf8c",
+                                         "size":  14326
+                                     },
+                                     {
+                                         "path":  "vf_s.webp",
+                                         "sha256":  "32a9b64d0312b9e2a34328c88eebdb0224c6627359633168cca033ef2aca828a",
+                                         "size":  14880
+                                     }
+                                 ]
+                   },
                    {
                        "installId":  "hot.waynedotapk.solar_eclipse",
                        "id":  "solar_eclipse",
