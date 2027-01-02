@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "generatedAt":  "2027-01-01T05:29:11Z",
+    "generatedAt":  "2027-01-02T07:57:40Z",
     "registryRepo":  "Waynedotapk/ZEE5Dash-Themes",
     "themes":  [
                    {
@@ -8,12 +8,12 @@
                        "id":  "ae5i_chroma_shift",
                        "name":  "AE5i Chroma Shift",
                        "shortTag":  "CHROMA",
-                       "subtitle":  "Wayne feat. Gemini Neon · 实车三合一速度×档位切机位 · 7 档纯血小米车漆 · 60 FPS 双轮真转 · 追尾小仪表画中画",
-                       "description":  "Wayne feat. Gemini Neon · 实车三合一速度×档位切机位 · 7 档纯血小米车漆 · 60 FPS 双轮真转 · 追尾小仪表画中画",
+                       "subtitle":  "Wayne feat. Gemini Neon · 原生 480/600 双分辨率 · 速度×档位切机位 · 7 档小米车漆 · 60 FPS 双轮真转",
+                       "description":  "Wayne feat. Gemini Neon · 原生 480/600 双分辨率 · 速度×档位切机位 · 7 档小米车漆 · 60 FPS 双轮真转",
                        "author":  "Waynedotapk \u0026 Gemini Neon",
                        "license":  "GPL-3.0-only",
-                       "version":  "1.0.0",
-                       "minAppVersion":  "1.8.16",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.8.17",
                        "appearance":  "dark",
                        "brands":  "all",
                        "screens":  "all",
@@ -24,7 +24,8 @@
                                     "wheels",
                                     "weather",
                                     "music",
-                                    "custom"
+                                    "custom",
+                                    "dualres"
                                 ],
                        "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
                        "subpath":  "themes/ae5i_chroma_shift",
@@ -37,7 +38,7 @@
                        "entry":  "drawAE5iChromaShiftTheme",
                        "nitroEntry":  "drawAE5iChromaShiftNitro",
                        "previewPath":  "preview.webp",
-                       "packageSizeBytes":  315711,
+                       "packageSizeBytes":  583337,
                        "capabilities":  {
                                             "reactive":  true,
                                             "navigation":  false,
@@ -49,8 +50,8 @@
                        "files":  [
                                      {
                                          "path":  "AE5iChromaShiftTheme.swift",
-                                         "sha256":  "73d0259f126b5d2ef3bc63e99c1d0e787ae3b194e0a9a826d3b3ad45f245845d",
-                                         "size":  39721
+                                         "sha256":  "8a842dc46ddfef698852440e007f63000f76d8faa5e3dae7942c2ffc4358a489",
+                                         "size":  39409
                                      },
                                      {
                                          "path":  "mt_r.webp",
@@ -58,9 +59,19 @@
                                          "size":  46756
                                      },
                                      {
+                                         "path":  "mt_r_600.webp",
+                                         "sha256":  "e2084691d454c7a2ad8dc596c18a90731ebbfbc65a64c6549856b51be8d2a602",
+                                         "size":  51236
+                                     },
+                                     {
                                          "path":  "mt_s.webp",
                                          "sha256":  "9061f43773b040bcb99ee6993bc64bf0a115ebf6d386f650e85ed7bcc446d103",
                                          "size":  48610
+                                     },
+                                     {
+                                         "path":  "mt_s_600.webp",
+                                         "sha256":  "0ea1ed754db54aca82a835cc6b124994839671c0c50b853bce216c0dfde4bd9f",
+                                         "size":  53870
                                      },
                                      {
                                          "path":  "preview.webp",
@@ -73,9 +84,19 @@
                                          "size":  23676
                                      },
                                      {
+                                         "path":  "rp_1_600.webp",
+                                         "sha256":  "1d43c8a9a70d4bce491bf914c7377e180c4957e5a697a4c5808937224cc4827e",
+                                         "size":  25328
+                                     },
+                                     {
                                          "path":  "rp_2.webp",
                                          "sha256":  "5da369c8f04f08544032f25d1009947f21b8a7230b097eea4f0fc16727857af1",
                                          "size":  23634
+                                     },
+                                     {
+                                         "path":  "rp_2_600.webp",
+                                         "sha256":  "1bf5edfc97c0629d3e9353909a0205f8312ff75e86d8f93b158ea512324b5007",
+                                         "size":  25302
                                      },
                                      {
                                          "path":  "rp_3.webp",
@@ -83,9 +104,14 @@
                                          "size":  23546
                                      },
                                      {
+                                         "path":  "rp_3_600.webp",
+                                         "sha256":  "28d843ee4bbe74d957b62b68c27bb66dbcae9ee3ba8d7a9741d06aefd9a84814",
+                                         "size":  25508
+                                     },
+                                     {
                                          "path":  "theme.json",
-                                         "sha256":  "7ce4d16b7927c3ec7f1a800167897d9531d69d8d7e91faa6042cd74449b5f614",
-                                         "size":  1118
+                                         "sha256":  "6ec2a4d76f73599f4a040c2a9b3dfa0751ee511b30aa4a61fc6db9d8e4fb2564",
+                                         "size":  1394
                                      },
                                      {
                                          "path":  "vf_1.webp",
@@ -93,9 +119,19 @@
                                          "size":  14176
                                      },
                                      {
+                                         "path":  "vf_1_600.webp",
+                                         "sha256":  "ec9ad8ed723c697cdcba3130bea8956a893c670d1c6f04b2a64fc8473f3b76d9",
+                                         "size":  14300
+                                     },
+                                     {
                                          "path":  "vf_2.webp",
                                          "sha256":  "0c81d4f9c8a594efd5b7a4f5a46789a99e837cf76ea33b56fc9a92f923170c53",
                                          "size":  13926
+                                     },
+                                     {
+                                         "path":  "vf_2_600.webp",
+                                         "sha256":  "a0ce0e0bad7e654f6a8ac0fd57cc96928510438b98e8c5547457304a696de96a",
+                                         "size":  14084
                                      },
                                      {
                                          "path":  "vf_3.webp",
@@ -103,9 +139,19 @@
                                          "size":  13952
                                      },
                                      {
+                                         "path":  "vf_3_600.webp",
+                                         "sha256":  "7573ba4526aff801a92a62caa4ca2327e1c3328f48e7a2e9dfa023669986570d",
+                                         "size":  14162
+                                     },
+                                     {
                                          "path":  "vf_h.webp",
                                          "sha256":  "e6e40223a62afc2a124d6a36f1e8904c2fe67b5727126005dca2a3cac742ba01",
                                          "size":  13844
+                                     },
+                                     {
+                                         "path":  "vf_h_600.webp",
+                                         "sha256":  "5502c262db3ef7e57422cc551bffd4553626bdf92b43b3aa384643883ce8c72c",
+                                         "size":  14126
                                      },
                                      {
                                          "path":  "vf_p.webp",
@@ -113,9 +159,1759 @@
                                          "size":  14326
                                      },
                                      {
+                                         "path":  "vf_p_600.webp",
+                                         "sha256":  "3467737d5093028b11f121c770f38ad04f6d495b84a9935a44a31479430c5b9c",
+                                         "size":  14444
+                                     },
+                                     {
                                          "path":  "vf_s.webp",
                                          "sha256":  "32a9b64d0312b9e2a34328c88eebdb0224c6627359633168cca033ef2aca828a",
                                          "size":  14880
+                                     },
+                                     {
+                                         "path":  "vf_s_600.webp",
+                                         "sha256":  "90efc38f3568d6a7cba58bcd17064f5d103c53d3c315ec24b66c341bb7b043df",
+                                         "size":  15302
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.aero_weather",
+                       "id":  "aero_weather",
+                       "name":  "Aero Weather",
+                       "shortTag":  "AERO",
+                       "subtitle":  "Wayne feat. Gemini Neon · 实况天穹气象 + 离线 24h 兜底 · 回收极光 · 右置车速通透歌词",
+                       "description":  "Wayne feat. Gemini Neon · 实况天穹气象 + 离线 24h 兜底 · 回收极光 · 右置车速通透歌词",
+                       "author":  "Waynedotapk \u0026 Gemini Neon",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.8.0",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "weather",
+                                    "glass",
+                                    "celestial",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/aero_weather",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "AeroWeatherTheme.swift",
+                       "entry":  "drawAeroWeatherTheme",
+                       "nitroEntry":  "drawAeroWeatherNitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  26008,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  true,
+                                            "usesGear":  true,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "AeroWeatherTheme.swift",
+                                         "sha256":  "1635ef9ea1085e23830f305852fafc001cad944a22490068df50fea15ea06863",
+                                         "size":  25135
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "5b8d9fd0e73b03adbea9ea2edf3b8b8c459b1ca03c9f715d88b4beabc0e7c49b",
+                                         "size":  873
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.alitalia_stratos",
+                       "id":  "alitalia_stratos",
+                       "name":  "Alitalia Lancia Stratos",
+                       "shortTag":  "STRATOS",
+                       "subtitle":  "ALITALIA · LANCIA STRATOS · 意航绿红楔形拉力涂装 + 三区大字表舱 · 动态满刻度 · 七档映射",
+                       "description":  "1974–76 WRC 三连冠 Lancia Stratos 经典 Alitalia 意航白绿红楔形涂装。左功率表与音乐歌词大卡、中央动态满刻度大表盘、右侧领航员大字电量续航舱，完整支持七档映射与三色拉力氮气。",
+                       "author":  "Waynedotapk \u0026 MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "light",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "racing",
+                                    "mechanical",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/alitalia_stratos",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "AlitaliaStratosTheme.swift",
+                       "entry":  "drawAlitaliaStratosTheme",
+                       "nitroEntry":  "drawAlitaliaStratosNitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  24154,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "AlitaliaStratosTheme.swift",
+                                         "sha256":  "1d80bc47e291cb01849c83d0cd5189bc2c180cdb2ef32fa9a6a68f0631098cd3",
+                                         "size":  22921
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "7f00c583512e4b8300db3361ea755b3bb2c43c50b4059f00da9a2fb4a47a96d9",
+                                         "size":  1233
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.asphalt",
+                       "id":  "asphalt",
+                       "name":  "Asphalt Road Line",
+                       "shortTag":  "ASPHALT",
+                       "subtitle":  "路面标线 · 沥青黑 + 路漆白 + 交通黄 · 路线盾牌 · 车道虚线氮气",
+                       "description":  "极核 AE5i (1024×480) 俯视沥青路面仪表：径向沥青底 + 230 颗颗粒噪点、路缘白线、两道弯道胎痕；底部黄色车道虚线随 ctx.now 持续流动。右侧 254px 路漆白速度字带喷涂投影与档位色辉光，下方黄色实线与 KM/H（音乐态缩至 90%＝228px 仍居右）。左侧为绿色路线盾牌 03（锁止档显示 P/H/N/R）、MUSE ROUTE / LANE 03 注记、刷在路面上的大号档位名、白色标线 + 档位色短标、五行虚线引导数据（电量 / 续航 / 功率 / 电压 / 行程）与三枚依次呼吸的黄色导向箭头。放歌时左侧紧凑条与中栏歌词卡为深色路面卡并完整保留电量% / 续航 / 功率 / 电压 / 行程 / 时钟。切入 SPORT 触发 1.2s 过场（车道虚线拉丝 → 黄黑警示带从左侧滑入并显示 ZEEHO / SPORT → 滑出）。氮气为底部胎痕黑烟、拉丝车道虚线、全亮导向箭头、路面碎屑与路缘闪白（零灯柱）。7 档显式映射，主色随档位切换。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "road",
+                                    "graphic",
+                                    "bold",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/asphalt",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "AsphaltTheme.swift",
+                       "entry":  "drawAsphaltTheme",
+                       "nitroEntry":  "drawAsphaltNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  101194,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "AsphaltTheme.swift",
+                                         "sha256":  "7ee20c38767b3e03a1faa5356b7e6fef87c47fb55e134467e8f2abab9eb0a5e9",
+                                         "size":  46188
+                                     },
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "4def16c880652e4b551be5436e73ee67615aad5643b629c0f99fedc05a02e2c3",
+                                         "size":  52993
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "b181afb2f9f27c63bd210f518bfc535b17a8169ece89d4ffed3da1d9b787d848",
+                                         "size":  2013
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.axiom",
+                       "id":  "axiom",
+                       "name":  "Orbit Axiom Hud",
+                       "shortTag":  "AXIOM",
+                       "subtitle":  "极简航天姿态仪 · 发丝细线 · 轨道环 · 姿态地平线 · 引力透镜氮气",
+                       "description":  "极核 AE5i (1024×480) 极简航天姿态仪风格仪表：取消一切厚重金属，只用 1px 钛银细线、120 点轨道环（每 3°）与 r186 反向旋转虚线环；270° 扫角，1.1px 发丝指针贯穿刻度带，速度头为白色光点 + 加速拖尾；只保留 0/20/40/60/80 五个轻字重数字；r108 内盘内置随 leanAngle 倾斜的姿态地平线（端点双珠 + 俯仰刻度）。左翼为细线排版与发丝电量线，右翼为连续发丝功率线。放歌时表盘 93%（400px）右移 cx=626，封面用偏移细框 + 对角角标，EQ 为细线律动，右侧紧凑条全部细线化并保留电量% / 续航 km / 电压 / 档位。SPORT 过场为十字丝展开 + 扩散细环 + 宽字距 ZEEHO 收拢；氮气为引力透镜：表圈发丝脉冲、5 层马赫细环、轨道环上 3 颗粒子加速绕行拖尾、32 根径向刻度、四角角标与上下发丝线，全程无灯柱。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "minimal",
+                                    "instrument",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/axiom",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "AxiomTheme.swift",
+                       "entry":  "drawAxiomTheme",
+                       "nitroEntry":  "drawAxiomNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  145836,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "AxiomTheme.swift",
+                                         "sha256":  "5f63bd6c8d85c38827bc8426556358f19956522384f84ca750a062ac19fd484a",
+                                         "size":  69883
+                                     },
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "ba14da2fc6cb29e1760f1b98fd4f42263dae7102acc9fd53f8bbe664fd4c18ac",
+                                         "size":  74045
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "5a2ac292dd9ed7fa0289a8288f807c2b0d1ea832c673e149cce45a8d3f523baf",
+                                         "size":  1908
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.bayside_r34",
+                       "id":  "bayside_r34",
+                       "name":  "Bayside Gtr R34",
+                       "shortTag":  "MFD",
+                       "subtitle":  "湾岸蓝白底红针大表 + 碳纤 MFD 多通道遥测屏 · 动态满刻度 · 七档映射 · 歌词态",
+                       "description":  "经典湾岸蓝与黑红赛道斜纹搭配超大白底红针速度表（r=182）与右侧全幅碳纤维 MFD 多通道数字遥测屏（纯视觉无车名干扰），完整支持动态满刻度、七档映射、音乐歌词大卡与专属氮气。",
+                       "author":  "Waynedotapk \u0026 MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "racing",
+                                    "digital",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/bayside_r34",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "BaysideR34Theme.swift",
+                       "entry":  "drawBaysideR34Theme",
+                       "nitroEntry":  "drawBaysideR34Nitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  21358,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "BaysideR34Theme.swift",
+                                         "sha256":  "636a87384abf0d5b988ac62d5040b9998ca1e98a14838296f1a07764f458f3a2",
+                                         "size":  20164
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "5a3178f6c0f0d37b0e6f9521b01b9f2f2f72b680a340c1528af4747cf897ed37",
+                                         "size":  1194
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.comic",
+                       "id":  "comic",
+                       "name":  "Pop Comic Blast",
+                       "shortTag":  "COMIC",
+                       "subtitle":  "波普漫画 · 电光黄网点 · 蓝爆炸星芒 · 黑描边速度字 · 拟声氮气",
+                       "description":  "极核 AE5i (1024×480) 美式波普漫画浅色仪表：电光黄打底、右上/左下网点三角与缓慢旋转的蓝色爆炸星芒（内含白色网点）；右侧 252px 白字速度带 12px 黑描边与红色硬投影，音乐态缩至 90%（227px）仍居右，锁止档显示 P/H/R/N 大字与黑底黄字状态条。骑行态左上是黑底 GEAR 标签 + 黑边白色对话气泡（斜体档位名，ZEEHO SPORT / HILL HOLD 自动两行），下方黑边白卡罗列 BATTERY / RANGE / POWER / VOLT / TRIP。放歌时左侧竖排分镜格保留电量% / 续航 km / 功率 / 电压 / 行程 / 时钟，中栏为迷你漫画封面 + 歌名 + 黄底黑边歌词旁白框 + 进度条。切入 SPORT 触发 1.20s 过场（放射聚焦线收拢 → 爆炸星芒上的 ZEEHO SPORT 粗描边大字 → 星芒放大盖屏硬切）。氮气为白闪 + 黑速度线 + 冲击星环 + 「POW!」拟声字 + 上下红蓝边条（零灯柱）。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "light",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "comic",
+                                    "popart",
+                                    "light",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/comic",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "ComicTheme.swift",
+                       "entry":  "drawComicTheme",
+                       "nitroEntry":  "drawComicNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  160114,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "ComicTheme.swift",
+                                         "sha256":  "eb34dad5a39d5d3ad51985a0d21334cbd114d93479eff8b62efb23d0e792bee8",
+                                         "size":  45707
+                                     },
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "1278e54a9ac33a663c9fe2761693cd4dafad48ba4b0369459a438a32402d746c",
+                                         "size":  112476
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "de059d0cd4db40222dafcec38bacd435f13ce09b63b0db0f366218d2c245b686",
+                                         "size":  1931
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.ferro",
+                       "id":  "ferro",
+                       "name":  "Liquid Ferro Spike",
+                       "shortTag":  "FERRO",
+                       "subtitle":  "Wayne feat. Gemini Neon · 功率/回收双物理液态磁流体 · 通透宽幅歌词 · 底部全宽遥测 · 七档换色",
+                       "description":  "Wayne feat. Gemini Neon 旗舰重铸版液态磁流体仪表（1024×480）：中央实时磁流体金属球随功率与动能回收呈现双物理形态（0 kW 静谧黑镜液面、正功率越高爆发越锋利的液态金属尖刺、动能回收切冰青向心引力波纹、放歌叠加声波律动）；右上 Wayne feat. Gemini Neon 联名铭牌；高通透宽幅大字歌词舞台 + 底部全宽五格超大遥测坞，完整支持 7 档视觉换色、1.2s SPORT 磁爆过场与磁刺氮气。",
+                       "author":  "Waynedotapk \u0026 Gemini Neon",
+                       "license":  "GPL-3.0-only",
+                       "version":  "2.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "material",
+                                    "ferrofluid",
+                                    "dark",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/ferro",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "FerroTheme.swift",
+                       "entry":  "drawFerroTheme",
+                       "nitroEntry":  "drawFerroNitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  25191,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "FerroTheme.swift",
+                                         "sha256":  "659e7604f693ac40a0da36a395cc20f4d7caebed790963aceca62c336b8c5c2f",
+                                         "size":  23719
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "2def54abdf83602fb145fa20a5134cde47cd418556312464d8ecb4b42fe1cb44",
+                                         "size":  1472
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.grid",
+                       "id":  "grid",
+                       "name":  "Swiss Grid Type",
+                       "shortTag":  "GRID",
+                       "subtitle":  "瑞士字体排印 · 巨型右锚速度字 · 双色套印块 · 错版过场 · 套印溢出氮气",
+                       "description":  "极核 AE5i (1024×480) 瑞士字体排印风格仪表：彻底取消表圈与指针，340px 级巨型速度数字右对齐锚定为画面主体，背后垫随 7 档换色的双色套印块（ASSIST 钛灰 / ECO 青绿 / STREET 琥珀＋青 / ZEEHO SPORT 绯红＋金 / H 坡道冰蓝 / P 驻车冷钢灰 / R 倒车铜橙）与套印重叠区，五根发丝网格竖线贯穿全屏。骑行态左栏为档位大字（HILL HOLD / ZEEHO SPORT 自动两行）与 BATTERY / RANGE / POWER / VOLT / TRIP 五行数据。放歌时网格竖线滑动重排：左侧紧凑条保留电量% / 续航 km / 功率 / 电压 / 行程 / 时钟，中间为封面 + 海报级大字歌词舞台，巨型速度字缩至 90%（306px）仍居右侧。切入 SPORT 触发 1.20s 套印错版过场（绯红/金色板合拢 → 黑字 ZEEHO SPORT 重影对准 → 色板滑开）。氮气为上下套印色带溢出 + 右区速度发丝线 + 四角套准十字（零灯柱）。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "typographic",
+                                    "swiss",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/grid",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "GridTheme.swift",
+                       "entry":  "drawGridTheme",
+                       "nitroEntry":  "drawGridNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  89050,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "GridTheme.swift",
+                                         "sha256":  "8660dd7ec8e5b88bfa25dc4af8fe397ad59c1d21b514130b46a8a6924fd3dcab",
+                                         "size":  40622
+                                     },
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "f469b9577257e1942db9ca8b35d28b56d95a65db9468710e83413161bc015246",
+                                         "size":  46488
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "88dcef3cd2db1415970948a67595e8cc5a85f502b7734e9d3a97d18d2a326d8e",
+                                         "size":  1940
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.gt",
+                       "id":  "gt",
+                       "name":  "Euro Gt Dial",
+                       "shortTag":  "GT",
+                       "subtitle":  "60s 欧洲 GT 速度表 · 镀铬三层圈 · 象牙白衬线盘 · 滚轮字窗",
+                       "description":  "极核 AE5i (1024×480) 60 年代欧洲经典 GT 跑车速度表：深棕皮革底 + 上下两道缝线，居中象牙白衬线盘面（镀铬三层表圈、82 以上红色警示弧、0–100 共 11 个衬线刻度数字、细密刻度），红色细针配镀铬圆帽，6 点位四格机械滚轮字窗显示 0 + 三位速度（锁止档显示 P/H/N/R 大字）。左右为衬线体 3+3 布局：左 BATTERY / RANGE / POWER，右 VOLT / TRIP / CLOCK，左上 GT · 1967，右上红色速度大字，底部斜体落款。放歌时表盘保持在正中并缩至 90%，左侧紧凑条保留电量% / 续航 / 功率 / 电压 / 行程 / 时钟，右侧歌词卡显示封面、标题、大字歌词与进度，指针照常摆动。SPORT 过场为表针 270° 扫弧 + 双色横线 + 衬线 ZEEHO SPORT 字幕。氮气为零灯柱的 270° 扩散脉冲弧、上下速度划痕与指针高频抖动。7 档显式映射（-3=P / -2=H / -1=R / 0=N / 1..4）。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "retro",
+                                    "pointer",
+                                    "classic",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/gt",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "GtTheme.swift",
+                       "entry":  "drawGtTheme",
+                       "nitroEntry":  "drawGtNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  121719,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "GtTheme.swift",
+                                         "sha256":  "196fd2a6d911ec281422bbea59e9639a81f17b3046b27741f27048f5a18b57e5",
+                                         "size":  53413
+                                     },
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "06a745a496b67b5366b450b23a67f64961f222bb021160c8a24d53c4f6b47a49",
+                                         "size":  66387
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "225a781a8bf47c55bd52a39af12f00f5d2de468aa953f77504f948356d25c89e",
+                                         "size":  1919
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.gulf_gt40",
+                       "id":  "gulf_gt40",
+                       "name":  "Gulf Ford Gt40",
+                       "shortTag":  "GT40",
+                       "subtitle":  "GULF OIL · FORD GT40 · 粉蓝竖橙双大表 + 四联大字数据舱 · 动态满刻度 · 七档映射",
+                       "description":  "1968/69 Le Mans 冠军 Ford GT40 经典海湾粉蓝橙涂装。左功率大表 + 右动态满刻度速度大表 + 居中橙条四联大字遥测舱，6.2 寸大字优化，完整支持七档映射、音乐歌词大卡与专属氮气特效。",
+                       "author":  "Waynedotapk \u0026 MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.2.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "light",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "racing",
+                                    "mechanical",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/gulf_gt40",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "GulfGt40Theme.swift",
+                       "entry":  "drawGulfGt40Theme",
+                       "nitroEntry":  "drawGulfGt40Nitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  27770,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "GulfGt40Theme.swift",
+                                         "sha256":  "8fc8e460bda9fa9e6dfa6ef9f4f78b55cd06d08c43bc8a92e3f47e53d94b0a14",
+                                         "size":  26588
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "5881b8ee90be7946c8ad7ea113bfa2e98ad189839c64064c24fd6eef9f911e2f",
+                                         "size":  1182
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.jps_lotus72",
+                       "id":  "jps_lotus72",
+                       "name":  "Jps Lotus 72d",
+                       "shortTag":  "LOTUS",
+                       "subtitle":  "JPS · LOTUS 72D · 黑金双腰线 + 7 颗换挡灯大表 + 金框 F1 数码速度窗 · 动态满刻度 · 七档映射",
+                       "description":  "1972 F1 冠军车 Team Lotus 72D 经典黑金涂装。左金圈功率大表配 7 颗换挡灯，右金框巨字 F1 数码速度窗，底部五格黑金大字遥测带，完整支持七档映射、音乐歌词大卡与专属氮气特效。",
+                       "author":  "Waynedotapk \u0026 MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "racing",
+                                    "mechanical",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/jps_lotus72",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "JpsLotus72Theme.swift",
+                       "entry":  "drawJpsLotus72Theme",
+                       "nitroEntry":  "drawJpsLotus72Nitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  21186,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "JpsLotus72Theme.swift",
+                                         "sha256":  "a2610b8a13ca7067e6fe212d2dc5040b9955a5152000cedbf6a2fcc5d98692fa",
+                                         "size":  19984
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "4c6ee1b0afcbab375d90bb37cf950601e6b84997e898018c123752ae3ab001b1",
+                                         "size":  1202
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.lfa_cluster",
+                       "id":  "lfa_cluster",
+                       "name":  "Lfa Metal Ring",
+                       "shortTag":  "LFA METAL",
+                       "subtitle":  "CNC 拉丝金属滑环 · 七档材质 (含R/H/P) · Sport 动画 · 滑环歌词",
+                       "description":  "极核 AE5i (原生 1024×480 / 1024×600 双分辨率) 原生满幅 CNC 金属质感滑环仪表。保留标志性 6 层拉丝金属倒角圆环与五阶柔和光弧，完整支持档位映射且不同档位呈现专属金属工艺：ECO 冷淬冰青钛银 / STREET 香槟钛金枪灰 / ZEEHO SPORT 黑曜锻造黑钛 + 阳极绯红倒角（切入触发三幕机械过场动画），1 档推车档保持极简原色钛灰；放歌时圆环真实右滑让出 108×108 大封面歌词舞台，内置醒目无边柱马赫环氮气特效。",
+                       "author":  "RideSafe Wayne \u0026 ZEE5Dash",
+                       "license":  "UNLICENSED",
+                       "version":  "2.3.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "mechanical",
+                                    "racing",
+                                    "gear",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/lfa_cluster",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "LfaClusterTheme.swift",
+                       "entry":  "drawLfaClusterTheme",
+                       "nitroEntry":  "drawLfaClusterNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  127224,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  true,
+                                            "mapBackdrop":  true,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "LfaClusterTheme.swift",
+                                         "sha256":  "0e0437e17d3eb9b5ce7ada1dce48a6d0c189a27163c91473b5d30687e2ba8614",
+                                         "size":  60313
+                                     },
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "fb91a6e50c22494e5304a70f94fd1549da75c8961743b57e1d0275f01fda1856",
+                                         "size":  65378
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "f94b9e629a2d54e1998580341d1f92ca2a7c33f6639251fdcb883acc9ac3431e",
+                                         "size":  1533
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.lfa_zeeho_sport",
+                       "id":  "lfa_zeeho_sport",
+                       "name":  "Zeeho Gear",
+                       "shortTag":  "ZEEHO GEAR",
+                       "subtitle":  "大字满幅机械圆盘 · 放歌大封面滑移歌词 · 醒目马赫环氮气",
+                       "description":  "极核 AE5i (原生 1024×480 / 1024×600 双分辨率) 原生满幅专属 ZEEHO GEAR 机械仪表。支持速牛/外接控制器完整 4 档映射（1=ASSISTANT、2=ECO、3=STREET、4=ZEEHO SPORT），纯黑零泛光 OLED 负空间，ChakraPetch-Bold 机甲金属拉丝字体，完整 -1.5kW 动能回收刻度与每档专属五阶功率色域，0 km/h 驻车极简只留圆环、起步错峰进场，切入 ZEEHO SPORT 触发三幕机械过场与四段式分体机甲圆环，内置专属无边柱马赫环氮气特效。",
+                       "author":  "RideSafe Wayne \u0026 ZEE5Dash",
+                       "license":  "UNLICENSED",
+                       "version":  "3.5.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "mechanical",
+                                    "racing",
+                                    "gear",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/lfa_zeeho_sport",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "LfaZeehoSportTheme.swift",
+                       "entry":  "drawLfaZeehoSportTheme",
+                       "nitroEntry":  "drawLfaZeehoSportNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  137951,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  true,
+                                            "mapBackdrop":  true,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  true
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "LfaZeehoSportTheme.swift",
+                                         "sha256":  "1312dad25dd4530c17c612997254d0b316f25637bd1e6d59cf9538accec3b191",
+                                         "size":  71046
+                                     },
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "fb91a6e50c22494e5304a70f94fd1549da75c8961743b57e1d0275f01fda1856",
+                                         "size":  65378
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "1fbcf530c2bb3ecabe661cd19972dc350aa517dcdc7e9a8d820a66bff8669c83",
+                                         "size":  1527
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.livery",
+                       "id":  "livery",
+                       "name":  "Gulf Racing Livery",
+                       "shortTag":  "LIVERY",
+                       "subtitle":  "赛车涂装 · 深海军蓝 + 信号橙斜带 · 白色号牌 + 斜切速度字 · 方格旗",
+                       "description":  "极核 AE5i (1024×480) 赛车涂装仪表：深海军蓝渐变底，一道信号橙斜带（带白 / 青双细线、氮气时随呼吸加宽）贯穿全屏，左上两道装饰细斜线，底边 64 格黑白方格旗随 ctx.now 缓慢滚动。右侧白色赛车号牌（圆角 20、深色硬投影、橙色头尾色带）：ZEEHO RACING / 档位编号、228px 斜切深蓝渐变速度字（音乐态号牌右移缩至 300px 高、速度字 90%）、KM/H 与 AE5i · 1024×480。左侧 LIVERY 标签、大号档位名、档位色下划块、方块项目符的五排数据（电量 / 续航 / 功率 / 电压 / 行程）与 ZEEHO RACING 落款。放歌时左侧紧凑条与中栏歌词卡为深蓝卡并完整保留电量% / 续航 / 功率 / 电压 / 行程 / 时钟。切入 SPORT 触发 1.2s 过场（三条斜带扫过 → 深蓝横幅 + 小方格旗 + ZEEHO / SPORT → 退场）。氮气为斜带冲刺、斜向速度线、底部方格旗频闪与橙青渐变顶边（零灯柱）。7 档显式映射，主副色随档位切换。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "racing",
+                                    "livery",
+                                    "gear",
+                                    "music",
+                                    "bold",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/livery",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "LiveryTheme.swift",
+                       "entry":  "drawLiveryTheme",
+                       "nitroEntry":  "drawLiveryNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  115906,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "LiveryTheme.swift",
+                                         "sha256":  "f13886a8f1cb98c5d9c2ae2cdc30e7dbfbcbd008ca75473efbd471452367bd8e",
+                                         "size":  44634
+                                     },
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "2eb0ee0b861655c9bb22684690fe3569107660f5f1256c26ef13007026f4b2ef",
+                                         "size":  69234
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "3d842f40bcf88452ba1984d945c8e26732679c48a02726444b288b2b9e21fe9a",
+                                         "size":  2038
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.marlboro_mp4",
+                       "id":  "marlboro_mp4",
+                       "name":  "Marlboro Mclaren Mp4",
+                       "shortTag":  "SENNA",
+                       "subtitle":  "MARLBORO · McLAREN MP4/4 · 塞纳 #12 致敬版 · 巴西头盔斜带 + 全幅碳纤 F1 大屏 · 七档映射",
+                       "description":  "致敬 1988 F1 冠军车 McLaren MP4/4 与车神 Ayrton Senna #12。左侧红白斜切 + 塞纳黄绿蓝头盔条纹 + 名言，右侧 604×390 全幅碳纤维 F1 遥测座舱屏（15 颗宽幅换挡灯 + 164px 巨字车速 + 12 段油门条），支持音乐歌词大卡与专属氮气。",
+                       "author":  "Waynedotapk \u0026 MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "light",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "racing",
+                                    "digital",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/marlboro_mp4",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "MarlboroMp4Theme.swift",
+                       "entry":  "drawMarlboroMp4Theme",
+                       "nitroEntry":  "drawMarlboroMp4Nitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  21993,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "MarlboroMp4Theme.swift",
+                                         "sha256":  "68917835066fb7ba7a9dadee9616a85035505cb6ea81c22d9f7c3153461d411e",
+                                         "size":  20740
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "78d9bcf13b43cd1db134e4b26fbdeb49d60619d6c6114d610cfbdd9ab753d029",
+                                         "size":  1253
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.martini_917",
+                       "id":  "martini_917",
+                       "name":  "Martini Porsche 917",
+                       "shortTag":  "917",
+                       "subtitle":  "MARTINI RACING · PORSCHE 917 · 象牙白三色赛车带 + 黑色三联大表舱 · 动态满刻度 · 七档映射",
+                       "description":  "1971 Le Mans 冠军 Porsche 917 经典 Martini 三色条纹涂装。大字优化黑底三联表舱（左功率 / 中巨字速度 / 右电量续航）配底边大号遥测栏，完整支持七档映射、音乐歌词大卡与专属氮气特效。",
+                       "author":  "Waynedotapk \u0026 MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.2.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "light",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "racing",
+                                    "mechanical",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/martini_917",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "Martini917Theme.swift",
+                       "entry":  "drawMartini917Theme",
+                       "nitroEntry":  "drawMartini917Nitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  25478,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "Martini917Theme.swift",
+                                         "sha256":  "ae146e9f7abc22bd3b0a92cd49f97e46b15f4504e847f1283392f56e753bbee1",
+                                         "size":  24269
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "46389ee2707ffe3a79de2067f553c513eb4d8641a6a9d17cbfe4ba3ed957c30e",
+                                         "size":  1209
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.material_weather",
+                       "id":  "material_weather",
+                       "name":  "Material Weather",
+                       "shortTag":  "M3",
+                       "subtitle":  "Wayne feat. Gemini Neon · Material 3 Expressive 动态色调 · 花瓣太阳与胶囊雨滴 · 右置车速",
+                       "description":  "Wayne feat. Gemini Neon · Material 3 Expressive 动态色调 · 花瓣太阳与胶囊雨滴 · 右置车速",
+                       "author":  "Waynedotapk \u0026 Gemini Neon",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.8.0",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "weather",
+                                    "material",
+                                    "minimal",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/material_weather",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "MaterialWeatherTheme.swift",
+                       "entry":  "drawMaterialWeatherTheme",
+                       "nitroEntry":  "drawMaterialWeatherNitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  23653,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  true,
+                                            "usesGear":  true,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "MaterialWeatherTheme.swift",
+                                         "sha256":  "f12c053b8aabd8ed5a989c3b567cd94309dfee6b516c0549af78f0550c8177b1",
+                                         "size":  22762
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "61ba711ca04d83617fb7d910c3cd852917b69d6d95821bf4d5788739b68d1fbd",
+                                         "size":  891
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.mini",
+                       "id":  "mini",
+                       "name":  "Classic Mini 65",
+                       "shortTag":  "MINI",
+                       "subtitle":  "60s 英国小车仪表 · 淡蓝车漆仪表台 + 黑盘白字大表 · 白针红尖",
+                       "description":  "极核 AE5i (1024×480) 60 年代英伦小车仪表（浅色主题）：淡蓝车漆仪表台径向底 + 底边两道腰线，居中黑色盘面大表（镀铬圈、0–100 每 10 一格 11 个白色数字与白色刻度、白色内环），白针红尖 + 镀铬圆帽；盘心下方 48px 白色速度大字与暖黄 KM/H（锁止档显示 P/H/N/R）。左右为深海军蓝直接印在车漆上的 3+3 数据：左 BATTERY / RANGE / POWER，右 VOLT / TRIP / CLOCK，左上 MINI · 1965，右上红色速度大字。放歌时表盘保持正中并缩至 90%，左侧紧凑条与右侧歌词卡为浅色卡并保留全部数据与歌词。SPORT 过场为 270° 扫弧 + 双横线 + 象牙白 / 红色 ZEEHO SPORT。氮气为零灯柱的 270° 扩散脉冲弧、上下速度划痕与指针抖动。7 档显式映射。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "light",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "retro",
+                                    "pointer",
+                                    "light",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/mini",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "MiniTheme.swift",
+                       "entry":  "drawMiniTheme",
+                       "nitroEntry":  "drawMiniNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  111750,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "MiniTheme.swift",
+                                         "sha256":  "1d37d3791ffdc11b67af583b50e6599c3e4cb9457b25b4da272dcac282c53843",
+                                         "size":  52086
+                                     },
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "8818b8a358133eca30314d8bce4841ea1af01de8ad60fc8acdda640510872aff",
+                                         "size":  57865
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "d5249f8607160b6c949245bc3660fde4da5ebf5ccd9b19a107d14fed3309201b",
+                                         "size":  1799
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.monolith",
+                       "id":  "monolith",
+                       "name":  "Monolith Shutter Dial",
+                       "shortTag":  "MONOLITH",
+                       "subtitle":  "闸门隧道工业盘 · 30 块闸板光圈 · 精密内弧 · 铭牌标签 · 过载波氮气",
+                       "description":  "极核 AE5i (1024×480) 重工业闸门隧道风格仪表：30 块厚重梯形闸板（r170–212，三段折面）拼成光圈表圈，速度不是画弧线而是把闸板一块块点亮，头部数块向白热过渡；内圈用 r135 精密细弧与 r142–158 刻度保持精度感；数字 0/20/40/60/80 在 r122。底部闸位坞显示 4 格厚块（P/H/R/N 显示字母）。左翼标签做成压印铭牌（深色底板 + 2.5px 档位色左标），电量 5 格厚块，2px 结构分隔条 + 档位色端帽；右翼为 12px 厚块功率条与块状氮气。放歌时表盘 93%（400px）右移 cx=626，封面上方粗刻度条 + 5px 粗刃歌词引导条，右侧紧凑条全部块状化并保留电量% / 续航 km / 电压 / 档位。SPORT 过场为 6 片横向闸板自上下合拢至缝 + ZEEHO 重压砸入 + 闸板向两侧滑开；氮气为闸板过载波：青色波峰逐块追尾扫过 30 块闸板 + 两圈分段装甲冲击环 + 上下 3 道排气格栅 + 外缘 30 根闸板缝刻度，无灯柱。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "industrial",
+                                    "mechanical",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/monolith",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "MonolithTheme.swift",
+                       "entry":  "drawMonolithTheme",
+                       "nitroEntry":  "drawMonolithNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  156876,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "MonolithTheme.swift",
+                                         "sha256":  "c256b1e0bfb8ce1fc171b5064551fd230dd3b5352c0978a5f0cf1914d281af07",
+                                         "size":  68136
+                                     },
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "af9e4094d2dc946f97ac9a466158c45d297b170698b7f3f8979526b50c2dd30a",
+                                         "size":  86708
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "96a88535afb0a7f2f655e91bebe333879c1217a68f406b759afba736ed3a1c8b",
+                                         "size":  2032
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.muscle",
+                       "id":  "muscle",
+                       "name":  "Muscle Red Needle",
+                       "shortTag":  "MUSCLE",
+                       "subtitle":  "60s 美式肌肉车仪表 · 宽幅镀铬圈 · 黑色盘面 · 亮红粗针",
+                       "description":  "极核 AE5i (1024×480) 60 年代美式肌肉车仪表：漆黑径向底，居中黑色盘面（宽幅镜面镀铬圈、0–100 每 10 一格共 11 个粗体数字，90 与 100 变红、刻度同步变红，白色内环），亮红粗针配镀铬圆帽，盘心下方 52px 白色速度大字与红色 KM/H（锁止档显示 P/H/N/R）。左右为 3+3 布局：左 BATTERY / RANGE / POWER（功率红字），右 VOLT / TRIP / CLOCK，左上 MUSCLE · AE5i 1969，右上红色速度大字。放歌时表盘保持正中并缩至 90%，左侧紧凑条保留电量% / 续航 / 功率 / 电压 / 行程 / 时钟，右侧歌词卡显示封面、标题、大字歌词与进度。SPORT 过场为 270° 扫弧 + 双横线 + 白 / 红 ZEEHO SPORT 大字。氮气为零灯柱的 270° 扩散脉冲弧、上下速度划痕与指针高频抖动。7 档显式映射。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "retro",
+                                    "pointer",
+                                    "muscle",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/muscle",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "MuscleTheme.swift",
+                       "entry":  "drawMuscleTheme",
+                       "nitroEntry":  "drawMuscleNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  109625,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "MuscleTheme.swift",
+                                         "sha256":  "c17e7ec59709014498dbf597fb5829a13538d5505899d6fd08c4b6d1262bfe57",
+                                         "size":  51509
+                                     },
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "34525cc1c6e482464fd0bf4832e031c2a3bc5ea56dde75ef2740e07ccb67bcc2",
+                                         "size":  56275
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "e7309b6e05c76b1b3c7293ef83c4fe9422a1d59f8d2629203e4e971daf29d6cc",
+                                         "size":  1841
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.night_rotor",
+                       "id":  "night_rotor",
+                       "name":  "Night Rotor",
+                       "shortTag":  "NIGHT ROTOR",
+                       "subtitle":  "航空涡轮表盘 · 功率涡轮 · 七档金属(含R/H/P) · 大表盘歌词舞台 · 专属氮气",
+                       "description":  "极核 AE5i (1024×480) 原创满幅航空涡轮机械仪表：中央 46 片涡轮叶片在驻车时完全静止，行驶中按实时输出功率联动加速（功率越大转速越快、倒车自动反转）并按档位色点亮；0–80 km/h 细刻度与短刃发光指针；72 段拉丝金属表圈随七档切换工艺（ASSIST 钛灰 / ECO 冰翠 / STREET 琥珀 / ZEEHO SPORT 绯红 / H 坡道驻车冰蓝 / P 驻车锁止冷钢灰 / R 倒车铜橙）。放歌时表盘保持 93% 超大直径（400px），左侧呈现大封面 + 大字蓝牙歌词，右侧自动切换紧凑电量/续航/功率遥测条；切入 SPORT 触发三幕机械过场，氮气为不遮表的表圈脉冲 + 速度线叠加。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.3.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "mechanical",
+                                    "racing",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/night_rotor",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "NightRotorTheme.swift",
+                       "entry":  "drawNightRotorTheme",
+                       "nitroEntry":  "drawNightRotorNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  150953,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "NightRotorTheme.swift",
+                                         "sha256":  "f5d0264963ac4d159428f1ea93ac3953d2673ad72244ce55538ea81771a7d8e5",
+                                         "size":  65558
+                                     },
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "891bce54de1d59d539403e755a1c71ef5b128dbe96a0328655e1713dc3bcb60a",
+                                         "size":  83726
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "d6a624182422231fe8b083be2247fb70956c804df308dea7426d52a61665cefa",
+                                         "size":  1669
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.nocturne",
+                       "id":  "nocturne",
+                       "name":  "Nocturne Light Trail",
+                       "shortTag":  "NOCTURNE",
+                       "subtitle":  "Wayne feat. Gemini Neon · 午夜高架长曝光车流光轨 · 通透宽幅歌词 · 底部全宽遥测 · 七档换色",
+                       "description":  "Wayne feat. Gemini Neon 旗舰重铸版午夜高架流光仪表（1024×480）：深蓝午夜城市天际线与微光窗格 + 随真实车速低频拉长飞掠的红/金/青长曝光车灯流光（底栏区自动柔暗护眼）；右上 Wayne feat. Gemini Neon 联名铭牌；高通透宽幅大字歌词舞台 + 底部全宽五格超大遥测坞，完整支持 7 档视觉换色、0–72 km/h 炽红超速提示、1.2s SPORT 过场与流光氮气。",
+                       "author":  "Waynedotapk \u0026 Gemini Neon",
+                       "license":  "GPL-3.0-only",
+                       "version":  "2.2.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "photo",
+                                    "night",
+                                    "warm",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/nocturne",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "NocturneTheme.swift",
+                       "entry":  "drawNocturneTheme",
+                       "nitroEntry":  "drawNocturneNitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  29466,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "NocturneTheme.swift",
+                                         "sha256":  "5e67c04b26cf64501312dc21d3d999f31a1be2c99b95293fb08b6aef56422cde",
+                                         "size":  28040
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "2b390f18f9c572a43b155d2b03aec9aae181dd212dfd71497433d3fab813de93",
+                                         "size":  1426
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.noir",
+                       "id":  "noir",
+                       "name":  "Cinema Noir Rain",
+                       "shortTag":  "NOIR",
+                       "subtitle":  "Wayne feat. Gemini Neon · 雨夜电影风压斜雨 · 烟熏玻璃大字歌词 · 底部全宽五格遥测 · 七档换色",
+                       "description":  "Wayne feat. Gemini Neon 旗舰重铸版雨夜电影仪表（1024×480）：35mm 电影胶片齿孔 + 午夜湿润路面霓虹散景 + 真实车速风压斜雨（0 km/h 垂雨落珠，50–72 km/h 大角度斜掠过镜，底栏区自动柔暗护眼）；右上 Wayne feat. Gemini Neon 联名铭牌；高通透烟熏玻璃宽幅大字歌词舞台 + 底部全宽五格超大遥测坞，放歌零缩水，完整支持 7 档视觉换色、动态满刻度、1.2s SPORT 片头过场与雨夜耀斑氮气。",
+                       "author":  "Waynedotapk \u0026 Gemini Neon",
+                       "license":  "GPL-3.0-only",
+                       "version":  "2.2.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "noir",
+                                    "cinematic",
+                                    "dark",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/noir",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "NoirTheme.swift",
+                       "entry":  "drawNoirTheme",
+                       "nitroEntry":  "drawNoirNitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  27068,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "NoirTheme.swift",
+                                         "sha256":  "7fcd8795bca375b55944a9b5af7636da759054eb64506cbd1d906dccefb2f9e1",
+                                         "size":  25610
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "1005344564cb4914a6e7c359a83bf4af7e7b18676dc0c66b70422ef313bcc321",
+                                         "size":  1458
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.op",
+                       "id":  "op",
+                       "name":  "Cobalt Op Wave",
+                       "shortTag":  "OP",
+                       "subtitle":  "欧普艺术 · 象牙白 + 黑波纹光栅 + 克莱因钴蓝圆盘 · 冲击环氮气",
+                       "description":  "极核 AE5i (1024×480) 欧普艺术浅色仪表（appearance: light）：象牙白底，右半屏 20 条黑色波纹光栅随 ctx.now 缓缓流动（氮气时振幅加大、流速加快），右侧朱红圆盘（带投影与黑描边）内 200px 象牙白速度字，音乐态圆盘缩小右移至 cx≈858 且速度字缩至 90%（180px）。左侧整块干净象牙白：OP · GEAR 标签、粗体档位名、档位色下划色块、点线引导的五行数据（电量 / 续航 / 功率 / 电压 / 行程）与 OPTICAL ART 落款。全屏仅黑 / 象牙白 / 朱红三色，圆盘颜色随 7 档切换（SPORT 档转为黑盘象牙字）。放歌时左侧紧凑条与中栏歌词卡为象牙白卡 + 黑描边，完整保留电量% / 续航 / 功率 / 电压 / 行程 / 时钟。切入 SPORT 触发 1.2s 过场（波纹加速 → 中央圆盘放大并显示 ZEEHO / SPORT → 圆盘吞没画面硬切）。氮气为黑 / 红交替同心冲击环、20 根径向闸片、上下黑红快门与左右速度条（零灯柱）。7 档显式映射。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.2.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "light",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "opart",
+                                    "light",
+                                    "graphic",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/op",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "OpTheme.swift",
+                       "entry":  "drawOpTheme",
+                       "nitroEntry":  "drawOpNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  127546,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "OpTheme.swift",
+                                         "sha256":  "860bbc7429f6162c3d6511143b43a85a3c2586b8c860c18566f84100843d42d0",
+                                         "size":  42520
+                                     },
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "411dd3a9237a96b32939d904db55556597659540236466d8d93f2b7c6e1cdddc",
+                                         "size":  83005
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "7c4fa4708b41747ca2b568b08371dc244051f8960b7c3a068b6fe0d0b9419b79",
+                                         "size":  2021
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.outrun",
+                       "id":  "outrun",
+                       "name":  "Gemini Neon",
+                       "shortTag":  "NEON",
+                       "subtitle":  "24h 朝阳/落日/霓虹月 · 0–72km/h 车速霓虹变色 · 护眼低频高速网格 · 通透玻璃歌词大屏",
+                       "description":  "Wayne feat. Gemini Neon —— 为极核 AE5i（原生 1024×480 / 1024×600 双分辨率）深度重铸的霓虹合成波通勤座舱。背景天象跟随实时时间与季节日照自动演进（清晨朝阳 → 午后晴空 → 经典条纹落日 → 深夜霓虹弯月与流星）；透视霓虹高速网格采用真实车速积分（0 km/h 驻车静止、随车速低频丝滑推进并带近景柔暗防晃眼）；右锚巨型速度数字与右上 Wayne feat. Gemini Neon 联名铭牌按 0–72 km/h 实车曲线同步霓虹升温（冰青 → 紫粉 → 橙金 → 炽红白芯色散）；全系 7 档视觉色彩联动，音乐态采用高通透玻璃宽幅大字歌词舞台 + 底部全宽五格超大遥测坞，保留 1.2s SPORT 霓虹百叶过场与夕阳耀斑氮气。",
+                       "author":  "Waynedotapk \u0026 Gemini Neon",
+                       "license":  "GPL-3.0-only",
+                       "version":  "2.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "retro",
+                                    "synthwave",
+                                    "neon",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/outrun",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "OutrunTheme.swift",
+                       "entry":  "drawOutrunTheme",
+                       "nitroEntry":  "drawOutrunNitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  48417,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "OutrunTheme.swift",
+                                         "sha256":  "4d8dc05987e9e8009a7822f548dd04e4688b8a2f521ff3e66cb219b70f028d19",
+                                         "size":  46679
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "638e9d91569b5210fb7ae492d9664582f9cca1895de654146c7d81a191b2eec2",
+                                         "size":  1738
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.rally_555",
+                       "id":  "rally_555",
+                       "name":  "Rally Subaru 555",
+                       "shortTag":  "RALLY",
+                       "subtitle":  "拉力蓝黄 10 颗顶置换挡灯 + 金边居中大表 + 左右超大遥测卡 · 动态满刻度 · 七档映射",
+                       "description":  "经典拉力蓝与荧光黄配色三联仪表（纯视觉无车名干扰）。顶置 10 颗换挡提示灯，中央金边大号速度表（r=172），左右超大字号功率/电压与电量/续航拉力领航卡，完整支持动态满刻度、七档映射、音乐歌词大卡与专属氮气。",
+                       "author":  "Waynedotapk \u0026 MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "racing",
+                                    "mechanical",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/rally_555",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "Rally555Theme.swift",
+                       "entry":  "drawRally555Theme",
+                       "nitroEntry":  "drawRally555Nitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  21056,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "Rally555Theme.swift",
+                                         "sha256":  "8742ca24bb2b6a73398aa0da8184fa9304f3645fded1ddf47aa71a19524aa14e",
+                                         "size":  19808
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "15b055e77879f1cff1b39d87776a81bbf6b3dd88c620a4d46079c4d6f57adef9",
+                                         "size":  1248
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.rallye",
+                       "id":  "rallye",
+                       "name":  "Group 4 Rallye",
+                       "shortTag":  "RALLYE",
+                       "subtitle":  "70s 拉力赛车仪表 · 哑光石墨黑 + 白盘红区 · 橙针 · 03 门牌与三枚辅助灯",
+                       "description":  "极核 AE5i (1024×480) 70 年代拉力赛车仪表：哑光石墨黑仪表台（细斜纹 + 底部黄 / 红拉力条），居中白盘（枪灰金属表圈、80 以上刻度与数字变红并带红色警示弧），亮橙针 + 深色圆帽；盘心下方 48px 速度大字与红色 KM/H（锁止档显示 P/H/N/R）。左右 3+3 布局：左 BATTERY / RANGE / POWER，右 VOLT / TRIP / CLOCK，左下白底黑字 03 拉力门牌（黄 / 红头条），右下三枚带镀铬圈的辅助灯（黄 / 黄 / 白），底部落款。放歌时表盘保持正中并缩至 90%，左侧紧凑条与右侧歌词卡为石墨黑卡并保留全部数据与歌词。SPORT 过场为 270° 扫弧 + 双横线 + 背白 / 黄色 ZEEHO SPORT。氮气为零灯柱的 270° 扩散脉冲弧、上下速度划痕，并让三枚辅助灯全亮射出光锥、指针高频抖动。7 档显式映射。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "retro",
+                                    "pointer",
+                                    "rally",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/rallye",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "RallyeTheme.swift",
+                       "entry":  "drawRallyeTheme",
+                       "nitroEntry":  "drawRallyeNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  124268,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "2616d8c3ca88a2df36c437f45ff38d741e7f5ed7ffa3e4612d36672791791336",
+                                         "size":  67803
+                                     },
+                                     {
+                                         "path":  "RallyeTheme.swift",
+                                         "sha256":  "5376a60381427480ce3622845a37b7cb1e3b4eaee385f99405233662136b994d",
+                                         "size":  54586
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "33ef2c310b1a2f168747fb3e0b6476a721e6df7523873c55aebd8f88d31c80c6",
+                                         "size":  1879
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.rocket",
+                       "id":  "rocket",
+                       "name":  "Retro Rocket 50s",
+                       "shortTag":  "ROCKET",
+                       "subtitle":  "50s 美式巡航仪表 · 湖水绿车漆 + 镀铬饰条 · 白盘 · 镀铬针红针尖",
+                       "description":  "极核 AE5i (1024×480) 50 年代美式巡航车仪表（浅色主题）：湖水绿径向车漆底，顶底两道镀铬饰条，居中白盘大表（宽幅镀铬圈、青色内环、深青刻度与 0–100 每 20 数字），镀铬针身 + 红针尖 + 镀铬大圆帽；6 点位镀铬描边胶囊窗显示 34px 深青速度字与 KM/H（锁止档显示 P/H/N/R）。左右 3+3 布局：左 BATTERY / RANGE / POWER，右 VOLT / TRIP / CLOCK，左上 ROCKET · 1957，右上象牙白速度大字。放歌时表盘保持正中并缩至 90%，左侧紧凑条（深青卡）与右侧歌词卡（深青卡）保留全部数据与歌词。SPORT 过场为 270° 扫弧 + 双横线 + 象牙白 / 红色 ZEEHO SPORT。氮气为零灯柱的 270° 扩散脉冲弧、上下速度划痕与指针抖动。7 档显式映射。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "light",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "retro",
+                                    "pointer",
+                                    "light",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/rocket",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "RocketTheme.swift",
+                       "entry":  "drawRocketTheme",
+                       "nitroEntry":  "drawRocketNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  139088,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "94b0787b93e70b7c6f01904ed1d71ce3299773446ac05ae39c294466adb61c39",
+                                         "size":  84195
+                                     },
+                                     {
+                                         "path":  "RocketTheme.swift",
+                                         "sha256":  "96a2b40a6e1f6c1d013cb687ca46c77ad98f7fb5f6d422b8d5b501bb9e9dfe54",
+                                         "size":  53084
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "972a8300187c9dac56beebf0d55360d1cfbdc555b7591af6a815a73eb0bd1f2d",
+                                         "size":  1809
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.ronin",
+                       "id":  "ronin",
+                       "name":  "Ronin Blade Dial",
+                       "shortTag":  "RONIN",
+                       "subtitle":  "刀刃式竞速盘 · 240° 开口 · 宽刃速度带 · 斜切分区 · 斩线氮气",
+                       "description":  "极核 AE5i (1024×480) 刀刃式竞速仪表：240° 开口表盘（150°→390°），底部留 120° 刀喉；r206 处 12px 宽刃速度带由暗轨 + 档位色填充 + 外缘白色刃口线构成，速度头为白色刃尖三角并带加速拖尾；内圈 r152 精密细弧；斜体重字（skew 0.12–0.14）贯穿全屏。刀喉内正向档显示 4 格斜切刃条，P/H/R/N 显示大字母。左右两翼的标签、档位条、电量条、功率条、氮气条全部斜切化。放歌时表盘 93%（400px）右移 cx=626，歌词引导条为斜切刃条，右侧紧凑条全斜切分段并保留电量% / 续航 km / 电压 / 档位。SPORT 过场为单刃斜斩 + 色散重字（1.05s 更短促）；氮气为全屏斜向斩线（自动避开表盘圆，不遮核心读数）+ 表圈两层反向刃弧 + 刃口充能，无灯柱。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "racing",
+                                    "blade",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/ronin",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "RoninTheme.swift",
+                       "entry":  "drawRoninTheme",
+                       "nitroEntry":  "drawRoninNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  146317,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "eed8157e6f9a085c44b8399a1d4fd5be537b8ed469313bb6fa8ec0385751f43c",
+                                         "size":  75681
+                                     },
+                                     {
+                                         "path":  "RoninTheme.swift",
+                                         "sha256":  "dbc0852fa8ebd3daacf01a0d1d4b8d1648607fe80b75276dab2aef94d365a9a1",
+                                         "size":  68819
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "6c3bdaaf5400d1ede6d2ae279b25ba5856e8fb398811d0d01555acbe6ea7796d",
+                                         "size":  1817
                                      }
                                  ]
                    },
@@ -124,12 +1920,12 @@
                        "id":  "solar_eclipse",
                        "name":  "Solar Eclipse",
                        "shortTag":  "ECLIPSE",
-                       "subtitle":  "Astra × Wayne feat. Gemini Neon · 7 档变色日蚀与光轨公路 · 动态内圈满刻度 · 回收极光 · 加宽通透歌词",
-                       "description":  "Astra × Wayne feat. Gemini Neon · 7 档变色日蚀与光轨公路 · 动态内圈满刻度 · 回收极光 · 加宽通透歌词",
+                       "subtitle":  "Astra × Wayne feat. Gemini Neon · 原生 480/600 双分辨率 · 7 档变色日蚀与光轨公路 · 动态内圈满刻度 · 回收极光",
+                       "description":  "Astra × Wayne feat. Gemini Neon · 原生 480/600 双分辨率 · 7 档变色日蚀与光轨公路 · 动态内圈满刻度 · 回收极光",
                        "author":  "Astra \u0026 Waynedotapk",
                        "license":  "GPL-3.0-only",
-                       "version":  "1.0.1",
-                       "minAppVersion":  "1.8.0",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.8.17",
                        "appearance":  "dark",
                        "brands":  "all",
                        "screens":  "all",
@@ -139,7 +1935,8 @@
                                     "dial",
                                     "weather",
                                     "gear",
-                                    "music"
+                                    "music",
+                                    "dualres"
                                 ],
                        "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
                        "subpath":  "themes/solar_eclipse",
@@ -152,7 +1949,7 @@
                        "entry":  "drawSolarEclipseTheme",
                        "nitroEntry":  "drawSolarEclipseNitro",
                        "previewPath":  null,
-                       "packageSizeBytes":  277360,
+                       "packageSizeBytes":  618876,
                        "capabilities":  {
                                             "reactive":  true,
                                             "navigation":  false,
@@ -168,9 +1965,19 @@
                                          "size":  44578
                                      },
                                      {
+                                         "path":  "bg_600.webp",
+                                         "sha256":  "40e4640e7ecf0f7ba68cba43910d37daa76763332794c729bc49dcf76ada854a",
+                                         "size":  58668
+                                     },
+                                     {
                                          "path":  "bg_amber.webp",
                                          "sha256":  "e64ec4b2329082b87e1a5a20f05871b53430e9f777cdccbf8d8a0d4052ebc2ad",
                                          "size":  42262
+                                     },
+                                     {
+                                         "path":  "bg_amber_600.webp",
+                                         "sha256":  "0867409403e8a2049c80101abc12b7ee038de08044d5af4fc3edbb414b2234df",
+                                         "size":  58896
                                      },
                                      {
                                          "path":  "bg_cyan.webp",
@@ -178,9 +1985,19 @@
                                          "size":  42608
                                      },
                                      {
+                                         "path":  "bg_cyan_600.webp",
+                                         "sha256":  "38010e00f3cfac4b483aed9ebe0ce228f00db7f9c248a6d8f0d0559d643699a5",
+                                         "size":  58950
+                                     },
+                                     {
                                          "path":  "bg_lime.webp",
                                          "sha256":  "066d15c264fc16d489ca801b65fe4d60decd5198dc2ae4f2feeb0c91d02af6b1",
                                          "size":  42268
+                                     },
+                                     {
+                                         "path":  "bg_lime_600.webp",
+                                         "sha256":  "348805f3115a29e1499e6c22786432eb73844d80e442c86e0439f4540cabdbc5",
+                                         "size":  57938
                                      },
                                      {
                                          "path":  "bg_mint.webp",
@@ -188,19 +2005,570 @@
                                          "size":  42494
                                      },
                                      {
+                                         "path":  "bg_mint_600.webp",
+                                         "sha256":  "d7ce35c3db7029583561e53b77dcfde62a3496b2b144861651d64acbf98ad3d5",
+                                         "size":  57602
+                                     },
+                                     {
                                          "path":  "bg_neutral.webp",
                                          "sha256":  "ae9fc3f730518fbae916c34e7783927ece50ac27f8ff99b603a5aa8af0774715",
                                          "size":  34454
                                      },
                                      {
+                                         "path":  "bg_neutral_600.webp",
+                                         "sha256":  "b83a8a88568f2ebd6a3425e5350036f3313f6b08eaf73f99114991fecb1295f5",
+                                         "size":  48588
+                                     },
+                                     {
                                          "path":  "SolarEclipseTheme.swift",
-                                         "sha256":  "e943755bf358a2fb4e24f65a41d997257926799257d11ccd21c095ce1a9ed795",
-                                         "size":  27739
+                                         "sha256":  "e90d3da538e09b8f333798dd76193148d7d1f6e48fa427364850c81a8e3d5635",
+                                         "size":  28373
                                      },
                                      {
                                          "path":  "theme.json",
-                                         "sha256":  "99fc3c61203b9e132938a92dd4ca0459eb10a66673ca45af938de05cd7172171",
-                                         "size":  957
+                                         "sha256":  "c10ac0bc81ec0973299aa374b367e0afe7ef363e61e18cc5a29ffc68996de4da",
+                                         "size":  1197
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.spectra",
+                       "id":  "spectra",
+                       "name":  "Sound Spectra Ring",
+                       "shortTag":  "SPECTRA",
+                       "subtitle":  "径向律动光谱盘 · 64 柱速度环 · VU 遥测 · 声谱爆散过场 · 声谱绽放氮气",
+                       "description":  "极核 AE5i (1024×480) 径向律动光谱仪表：把速度画成一段会呼吸的声谱——环上 64 根径向柱从 r150 基线向上生长，越接近当前车速柱越高，并随实时功率做行波律动（功率越大起伏越猛，驻车时几乎是一条平线）；外圈 r191–199 为 0–80 索引刻度，白色径向读数头指示当前速度；数字 0/20/40/60/80 置于内侧。左翼电量与右翼功率、氮气全部改为竖向 VU 柱。放歌时表盘 93%（400px）右移 cx=626，封面粗刻度条 + 7 柱谱 EQ，右侧紧凑条全 VU 化并保留电量% / 续航 km / 电压 / 档位。SPORT 过场为 64 道猩红柱自盘心爆散 + ZEEHO 白字带青/红双色错位残影（色散）+ 柱体向心收束；氮气为声谱绽放：点亮柱增高并转冰青白尖 + 两圈回声谱柱环旋转扩散 + 3 层马赫环 + 四角括号，无灯柱。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "music",
+                                    "spectrum",
+                                    "gear",
+                                    "dynamic",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/spectra",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "SpectraTheme.swift",
+                       "entry":  "drawSpectraTheme",
+                       "nitroEntry":  "drawSpectraNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  143537,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "c29047f2b2adff4d383085e165598b5ced8318891aa86a619d78ea7ba973b9e5",
+                                         "size":  74322
+                                     },
+                                     {
+                                         "path":  "SpectraTheme.swift",
+                                         "sha256":  "54758e0eeefe4a9cfa52db3ac342338e75c2c442a8491c5f43c86f9cf693f7eb",
+                                         "size":  67327
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "4954a845a7f68d305c233d5bac0561ef87b0b145a0349ab6f83d636835fe3cc9",
+                                         "size":  1888
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.telemetry",
+                       "id":  "telemetry",
+                       "name":  "Track Telemetry Lab",
+                       "shortTag":  "TELEMETRY",
+                       "subtitle":  "Wayne feat. Gemini Neon · 真实时双通道示波器 + 纵 G 加减速条 · 放歌保留示波器 · 底部全宽遥测",
+                       "description":  "Wayne feat. Gemini Neon 汽车工程级赛道遥测工作站（1024×480）：接入实车 s.speedHistory 车速历史折线与功率/回收双通道实时示波器 + 实时纵 G 加减速条 + 右侧 184px 巨字车速与 Wayne feat. Gemini Neon 铭牌。放歌时左上展开紧凑大字歌词卡，示波器依然完整保留在其下方不消失，配底部全宽五格超大遥测坞、动态满刻度、7 档视觉换色、发车灯 SPORT 过场与遥测扫描氮气。",
+                       "author":  "Waynedotapk \u0026 Gemini Neon",
+                       "license":  "GPL-3.0-only",
+                       "version":  "2.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "telemetry",
+                                    "racing",
+                                    "data",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/telemetry",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "TelemetryTheme.swift",
+                       "entry":  "drawTelemetryTheme",
+                       "nitroEntry":  "drawTelemetryNitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  24948,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "TelemetryTheme.swift",
+                                         "sha256":  "836d677564d3cb4e388b8ff5f8af42cd4171c7eb2947afc4a6d41c5909c3802a",
+                                         "size":  23485
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "596f21455fbac18b1b8598440281c93036e72fa8e3645882de66015037672ec5",
+                                         "size":  1463
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.tide",
+                       "id":  "tide",
+                       "name":  "Liquid Tide Gauge",
+                       "shortTag":  "TIDE",
+                       "subtitle":  "流体仪表 · 横向液面管即速度 · 等高线 · 潮涌过场 · 涌浪泡沫氮气",
+                       "description":  "极核 AE5i (1024×480) 流体仪表：无环无针，218px 细体速度数字右对齐锚定，整屏横向液面管即速度表——液位从管左端向右生长并随 7 档主色变化（ASSIST 钛灰 / ECO 冰玉 / STREET 琥珀 / ZEEHO SPORT 绯红 / H 坡道冰蓝 / P 驻车冷钢灰 / R 倒车铜橙），液面顶部有波动高光与发光浪尖头，下方 0/20/40/60/80 潮位刻度，背景有随档位染色的缓慢漂移等高线。骑行态左栏为 GEAR 标签、档位名与 BATTERY / RANGE / POWER / VOLT / TRIP 五行数据。放歌时液面管左端收缩让位：左侧紧凑条保留电量% / 续航 km / 功率 / 电压 / 行程 / 时钟，中间为封面 + 浮在液面上方的歌词与进度线，速度字缩至 90%（196px）仍居右侧。切入 SPORT 触发 1.15s 潮涌过场（绯红潮水带浪峰倒灌满屏 → 细体 ZEEHO / SPORT → 退潮）。氮气为 5 条涌浪线横扫 + 底部抬升涌浪 + 浪尖泡沫扩散（零灯柱）。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.2.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "fluid",
+                                    "minimal",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/tide",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "TideTheme.swift",
+                       "entry":  "drawTideTheme",
+                       "nitroEntry":  "drawTideNitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  49162,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "96a8ea5bf7056b6203dd211632c9cdfdffc4930e33c6721b012f02000b476fb1",
+                                         "size":  1928
+                                     },
+                                     {
+                                         "path":  "TideTheme.swift",
+                                         "sha256":  "5a61caeef0b545d44fc37d3367ed454244e543696079231b9ddedb7660c13f08",
+                                         "size":  47234
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.topo",
+                       "id":  "topo",
+                       "name":  "Night Topo Map",
+                       "shortTag":  "TOPO",
+                       "subtitle":  "夜间等高线地形图 · 松绿 + 沙色等高线 + 橙色 GPS 路线 · 高程标记",
+                       "description":  "极核 AE5i (1024×480) 户外地形图仪表：深松绿径向底 + 山体晕光，主峰 10 圈不规则等高线（每 5 圈橙色计曲线、其余沙色首曲线，随 ctx.now 轻微呼吸），左下与左上各一组小山等高线；橙色 GPS 路线从 (84,380) 沿参数曲线爬升至峰顶，起点带圈、路线上的徒步光点随 ctx.now 推进并带暖色光晕；2400 / 1800 / 1200 三处高程三角标记。右侧 250px 沙白速度字带深绿硬投影与深绿描边（先描边后填充），下方 KM/H（锁止档显示状态文字），音乐态缩至 90%（225px）仍居右。左侧 TOPO 标签、大号档位名、橙色下划块、五行数据（电量 / 续航 / 功率 / 电压 / 行程）与 CONTOUR 20M · SCALE 1:25 000 落款。放歌时左侧紧凑条与中栏歌词卡为深松绿卡并完整保留全部数据。切入 SPORT 触发 1.2s 过场（扩散等高环 → 橙色路线从左推进 → ZEEHO / SPORT）。氮气为等高脉冲环、路线高亮段疾走、高程标记闪动与底部地形剖面波（零灯柱）。7 档显式映射，主副色随档位切换。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.2.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "outdoor",
+                                    "topo",
+                                    "map",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/topo",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "TopoTheme.swift",
+                       "entry":  "drawTopoTheme",
+                       "nitroEntry":  "drawTopoNitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  49334,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "3703741c9a17e55116ae01cfba64833a70391b2c0b26615d0fe903e73972aedb",
+                                         "size":  2066
+                                     },
+                                     {
+                                         "path":  "TopoTheme.swift",
+                                         "sha256":  "36e6c821a4cfdbcb88815e7998b5729c03f00c28fd73e906eb8ad53f35558236",
+                                         "size":  47268
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.transit",
+                       "id":  "transit",
+                       "name":  "Metro Transit Line",
+                       "shortTag":  "TRANSIT",
+                       "subtitle":  "夜间线路图 · 03 号线主干 · 站点圆点 · 线路徽章 · 干线冲刺氮气",
+                       "description":  "极核 AE5i (1024×480) 夜间交通线路图仪表：近黑底 + 细经纬网格，三条彩色夜间线路（黄 / 青 / 紫）斜穿画面并带站点圆环与夜班车光点；左侧 03 号线主干：圆形线路徽章（显示当前档位编号或 P/H/N/R）、大号档位名、五个站点对应 BATTERY / RANGE / POWER / VOLT / TRIP，底部 01–04 档位图例。右侧 238px 巨型速度字带深色描边光晕与档位色霓虹重影，下方 KM/H 胶囊（锁止档显示 PARK · LOCKED 等状态条），右缘 14 格速度刻度。放歌时左侧保留完整紧凑条（电量% / 续航 / 功率 / 电压 / 行程 / 时钟），中栏为线路图风格歌词卡，速度字缩至 90%（214px）仍居右。切入 SPORT 触发 1.2s 过场（三条线路从两侧展开 → 站徽与 ZEEHO SPORT 大字 → 收束）。氮气为三条干线冲刺、右区站点圆环脉冲、车辆光条与上下灯带（零灯柱）。7 档显式映射，主色随档位切换。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "transit",
+                                    "network",
+                                    "graphic",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/transit",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "TransitTheme.swift",
+                       "entry":  "drawTransitTheme",
+                       "nitroEntry":  "drawTransitNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  106314,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "15b3f4f913494df241cdd05ba0b3bf87e74dc13b99b054e5b1f1033defe3fc60",
+                                         "size":  55924
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "cf530ff7ae9bdd9583fbdf643f0d75638a54f55e04b57bddca24651e2b7ec591",
+                                         "size":  1988
+                                     },
+                                     {
+                                         "path":  "TransitTheme.swift",
+                                         "sha256":  "48310bd23b6599bb94c9cdaf235c5eb83935e28673e2edf3cedcce0057eb3b6e",
+                                         "size":  48402
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.vanta",
+                       "id":  "vanta",
+                       "name":  "Vanta Steel Chrono",
+                       "shortTag":  "VANTA",
+                       "subtitle":  "黑钢计时码表 · 三爪卡钳 · 300° 全景扫角 · 激光开缝过场 · 无柱氮气",
+                       "description":  "极核 AE5i (1024×480) 原创满幅黑钢计时码表仪表：300° 全景扫角（0 在左下 / 80 在右下），0/20/40/60/80 大号刻度数字；96 段拉丝金属表圈随 7 档变色（ASSIST 钛灰 / ECO 冰翠 / STREET 琥珀 / ZEEHO SPORT 绯红 / H 坡道驻车冰蓝 / P 驻车锁止冷钢灰 / R 倒车铜橙），12/4/8 点三枚卡钳爪内嵌径向 LED 缝；悬浮菱形光标沿刻度带飞行并带加速拖尾；底部缺口嵌入 NITRO 罐量弧；112px 内盘含随倾角倾斜的地平线。放歌时表盘保持 93% 超大直径（400px）右移至 cx=626，左侧为封面 + 大字蓝牙歌词舞台，右侧紧凑条保留电量% / 续航 km / 电压 / 档位 / 功率 / NITRO / 行程。切入 SPORT 触发 1.15s 三幕过场（黑场幽灵 4 + 上下激光开缝 → 金属扫光掠过 ZEEHO 字标 → 斜向速度线退场），氮气为表圈脉冲环 + 马赫环 + 速度弧彗星 + 两侧速度线 + 四角括号（零灯柱）。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "mechanical",
+                                    "racing",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/vanta",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "VantaTheme.swift",
+                       "entry":  "drawVantaTheme",
+                       "nitroEntry":  "drawVantaNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  163567,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "381bd944448991dbcb645670fa91bb1c74b0c13b5235dc296599ccd9f3729acb",
+                                         "size":  88311
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "9daeab513e97d383e38865c552f4995b3122142ac87858fb12d26836f80c72db",
+                                         "size":  1955
+                                     },
+                                     {
+                                         "path":  "VantaTheme.swift",
+                                         "sha256":  "41b9278c2e6e5431acb0a54e416d31272d7f52f9c1df4f9cbedf42c711893885",
+                                         "size":  73301
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.veilside_rx7",
+                       "id":  "veilside_rx7",
+                       "name":  "Veilside Mazda Rx7",
+                       "shortTag":  "ROTARY",
+                       "subtitle":  "日落橙黑宽体三联大表 · 高转 13B 三角转子（正转/0功率静止/回收反转）· 动态满刻度 · 七档映射",
+                       "description":  "日落橙与曜石黑宽体切割三联性能表盘（纯视觉无车名干扰）。左表内置与实时功率双向联动的高转三角转子（含 3× 偏心轴内齿与动态残影拖尾：正功率狂飙正转、0 kW 完全静止、动能回收切青光反转），中表 164px 大车速，右表大号电量续航，完整支持七档映射、音乐歌词大卡与专属氮气。",
+                       "author":  "Waynedotapk \u0026 MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "racing",
+                                    "mechanical",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/veilside_rx7",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "VeilsideRx7Theme.swift",
+                       "entry":  "drawVeilsideRx7Theme",
+                       "nitroEntry":  "drawVeilsideRx7Nitro",
+                       "previewPath":  null,
+                       "packageSizeBytes":  28999,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "c1e0cd565740b4b96f692b3a9a69c498f8c8c7c92c8b8f9291ce3f9c4c27359a",
+                                         "size":  1369
+                                     },
+                                     {
+                                         "path":  "VeilsideRx7Theme.swift",
+                                         "sha256":  "0e9582d6bd728cd167e8e951c9ca491e16f6a05c92765d8e55dc54fd80381350",
+                                         "size":  27630
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.walnut",
+                       "id":  "walnut",
+                       "name":  "British Walnut Dial",
+                       "shortTag":  "WALNUT",
+                       "subtitle":  "60s 英伦豪华仪表 · 胡桃木纹仪表台 · 奶油盘面 · 四枚镀铬拨杆开关",
+                       "description":  "极核 AE5i (1024×480) 60 年代英伦豪华车仪表：整屏胡桃木纹仪表台（38 道正弦木纹曲线 + 暗角），居中奶油盘面表（细镀铬圈、衬线刻度与 0–100 每 20 数字），黑针红尖 + 镀铬圆帽；6 点位内凹数码窗显示 32px 速度字与 KM/H（锁止档显示 P/H/N/R）。左右 3+3 布局：左 BATTERY / RANGE / POWER，右 VOLT / TRIP / CLOCK，左右下方各两枚镀铬拨杆开关（LIGHTS / WIPER / HEAT / FOG，带标签），底部斜体落款。放歌时表盘保持正中并缩至 90%，左侧紧凑条与右侧歌词卡为木色深棕卡并保留全部数据与歌词。SPORT 过场为 270° 扫弧 + 双横线 + 奶油 / 金色衬线 ZEEHO SPORT。氮气为零灯柱的 270° 扩散脉冲弧、上下速度划痕，并点亮四枚拨杆指示灯。7 档显式映射。",
+                       "author":  "MUSE",
+                       "license":  "GPL-3.0-only",
+                       "version":  "1.1.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "retro",
+                                    "pointer",
+                                    "wood",
+                                    "gear",
+                                    "music",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/walnut",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "WalnutTheme.swift",
+                       "entry":  "drawWalnutTheme",
+                       "nitroEntry":  "drawWalnutNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  144324,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "b4d6fb5ee54fd4cf03b0d8d8674315d497cdcabe6510e6d1344cbf5d78274b93",
+                                         "size":  87370
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "56b981af845df580933a7814a764a376b6ab6f9ee777e0806d594082b6cbf395",
+                                         "size":  1834
+                                     },
+                                     {
+                                         "path":  "WalnutTheme.swift",
+                                         "sha256":  "9350fdfe7154a0fec6c6e459570a626465186e53c49c8884f7c56dac38e86f2a",
+                                         "size":  55120
+                                     }
+                                 ]
+                   },
+                   {
+                       "installId":  "hot.waynedotapk.zeeho_lyric",
+                       "id":  "zeeho_lyric",
+                       "name":  "Zeeho Lyric",
+                       "shortTag":  "ZEEHO LYRIC",
+                       "subtitle":  "左封面歌曲信息 · 右大字歌词 · 四档映射 · 纯黑零泛光",
+                       "description":  "专为极核 AE5i 6.2 寸 (1024×480) 打造的左右分屏歌词仪表。纯黑 #050608 零泛光底色，顶部精简车速、功率条与电量档位；左侧超大专辑封面、歌曲名、歌手、播放时长与进度条；右侧高辨识度大字多行实时蓝牙歌词与上一句回显，完整映射速牛/外接控制器 4 个档位（ASSIST 冷静钛灰 / ECO 冰玉 / STREET 琥珀扫光 / ZEEHO SPORT 猩红双竖标）；不放歌时自动切回居中大车速极简仪表，内置专属无边柱氮气特效。",
+                       "author":  "RideSafe Wayne \u0026 ZEE5Dash",
+                       "license":  "UNLICENSED",
+                       "version":  "2.2.0",
+                       "minAppVersion":  "1.6.8",
+                       "appearance":  "dark",
+                       "brands":  "all",
+                       "screens":  "all",
+                       "tags":  [
+                                    "minimal",
+                                    "music",
+                                    "gear",
+                                    "dualres"
+                                ],
+                       "repo":  "https://github.com/Waynedotapk/ZEE5Dash-Themes",
+                       "subpath":  "themes/zeeho_lyric",
+                       "mirrors":  [
+
+                                   ],
+                       "ref":  "main",
+                       "commitSha":  "",
+                       "entryFile":  "ZeehoLyricTheme.swift",
+                       "entry":  "drawZeehoLyricTheme",
+                       "nitroEntry":  "drawZeehoLyricNitro",
+                       "previewPath":  "preview.jpg",
+                       "packageSizeBytes":  75880,
+                       "capabilities":  {
+                                            "reactive":  true,
+                                            "navigation":  false,
+                                            "mapBackdrop":  false,
+                                            "continuousDynamic":  false,
+                                            "fullScreenMap":  false,
+                                            "requiresNinebotBLE":  false,
+                                            "usesGear":  true,
+                                            "nitroOpaqueTakeover":  false,
+                                            "customWallpaper":  false
+                                        },
+                       "files":  [
+                                     {
+                                         "path":  "preview.jpg",
+                                         "sha256":  "4d812ccb8171cc8baeb6d9ec01b677dfe9228170303e096c50ad4815e9c92619",
+                                         "size":  40074
+                                     },
+                                     {
+                                         "path":  "theme.json",
+                                         "sha256":  "54551b4eb1ca71c18c25558f2b85424cd265ef37e93bbacdf93022fe129a9f05",
+                                         "size":  1515
+                                     },
+                                     {
+                                         "path":  "ZeehoLyricTheme.swift",
+                                         "sha256":  "582f4a1b375e9ebe037fea2cdd56549eec7763498adf964342cd481658cf2ce1",
+                                         "size":  34291
                                      }
                                  ]
                    }

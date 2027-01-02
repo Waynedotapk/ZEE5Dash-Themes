@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "comic",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Pop Comic Blast",
+  "shortTag": "COMIC",
+  "subtitle": "波普漫画 · 电光黄网点 · 蓝爆炸星芒 · 黑描边速度字 · 拟声氮气",
+  "description": "极核 AE5i (1024×480) 美式波普漫画浅色仪表：电光黄打底、右上/左下网点三角与缓慢旋转的蓝色爆炸星芒（内含白色网点）；右侧 252px 白字速度带 12px 黑描边与红色硬投影，音乐态缩至 90%（227px）仍居右，锁止档显示 P/H/R/N 大字与黑底黄字状态条。骑行态左上是黑底 GEAR 标签 + 黑边白色对话气泡（斜体档位名，ZEEHO SPORT / HILL HOLD 自动两行），下方黑边白卡罗列 BATTERY / RANGE / POWER / VOLT / TRIP。放歌时左侧竖排分镜格保留电量% / 续航 km / 功率 / 电压 / 行程 / 时钟，中栏为迷你漫画封面 + 歌名 + 黄底黑边歌词旁白框 + 进度条。切入 SPORT 触发 1.20s 过场（放射聚焦线收拢 → 爆炸星芒上的 ZEEHO SPORT 粗描边大字 → 星芒放大盖屏硬切）。氮气为白闪 + 黑速度线 + 冲击星环 + 「POW!」拟声字 + 上下红蓝边条（零灯柱）。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "light",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "comic",
+    "popart",
+    "light",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "ComicTheme.swift",
+  "entry": "drawComicTheme",
+  "nitroEntry": "drawComicNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

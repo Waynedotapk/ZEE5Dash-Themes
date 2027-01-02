@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "mini",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Classic Mini 65",
+  "shortTag": "MINI",
+  "subtitle": "60s 英国小车仪表 · 淡蓝车漆仪表台 + 黑盘白字大表 · 白针红尖",
+  "description": "极核 AE5i (1024×480) 60 年代英伦小车仪表（浅色主题）：淡蓝车漆仪表台径向底 + 底边两道腰线，居中黑色盘面大表（镀铬圈、0–100 每 10 一格 11 个白色数字与白色刻度、白色内环），白针红尖 + 镀铬圆帽；盘心下方 48px 白色速度大字与暖黄 KM/H（锁止档显示 P/H/N/R）。左右为深海军蓝直接印在车漆上的 3+3 数据：左 BATTERY / RANGE / POWER，右 VOLT / TRIP / CLOCK，左上 MINI · 1965，右上红色速度大字。放歌时表盘保持正中并缩至 90%，左侧紧凑条与右侧歌词卡为浅色卡并保留全部数据与歌词。SPORT 过场为 270° 扫弧 + 双横线 + 象牙白 / 红色 ZEEHO SPORT。氮气为零灯柱的 270° 扩散脉冲弧、上下速度划痕与指针抖动。7 档显式映射。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "light",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "retro",
+    "pointer",
+    "light",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "MiniTheme.swift",
+  "entry": "drawMiniTheme",
+  "nitroEntry": "drawMiniNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

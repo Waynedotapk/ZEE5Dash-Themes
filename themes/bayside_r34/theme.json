@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "bayside_r34",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Bayside Gtr R34",
+  "shortTag": "MFD",
+  "subtitle": "湾岸蓝白底红针大表 + 碳纤 MFD 多通道遥测屏 · 动态满刻度 · 七档映射 · 歌词态",
+  "description": "经典湾岸蓝与黑红赛道斜纹搭配超大白底红针速度表（r=182）与右侧全幅碳纤维 MFD 多通道数字遥测屏（纯视觉无车名干扰），完整支持动态满刻度、七档映射、音乐歌词大卡与专属氮气。",
+  "author": "Waynedotapk & MUSE",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "racing",
+    "digital",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "BaysideR34Theme.swift",
+  "entry": "drawBaysideR34Theme",
+  "nitroEntry": "drawBaysideR34Nitro",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

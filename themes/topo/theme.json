@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "topo",
+  "version": "1.2.0",
+  "minAppVersion": "1.6.8",
+  "name": "Night Topo Map",
+  "shortTag": "TOPO",
+  "subtitle": "夜间等高线地形图 · 松绿 + 沙色等高线 + 橙色 GPS 路线 · 高程标记",
+  "description": "极核 AE5i (1024×480) 户外地形图仪表：深松绿径向底 + 山体晕光，主峰 10 圈不规则等高线（每 5 圈橙色计曲线、其余沙色首曲线，随 ctx.now 轻微呼吸），左下与左上各一组小山等高线；橙色 GPS 路线从 (84,380) 沿参数曲线爬升至峰顶，起点带圈、路线上的徒步光点随 ctx.now 推进并带暖色光晕；2400 / 1800 / 1200 三处高程三角标记。右侧 250px 沙白速度字带深绿硬投影与深绿描边（先描边后填充），下方 KM/H（锁止档显示状态文字），音乐态缩至 90%（225px）仍居右。左侧 TOPO 标签、大号档位名、橙色下划块、五行数据（电量 / 续航 / 功率 / 电压 / 行程）与 CONTOUR 20M · SCALE 1:25 000 落款。放歌时左侧紧凑条与中栏歌词卡为深松绿卡并完整保留全部数据。切入 SPORT 触发 1.2s 过场（扩散等高环 → 橙色路线从左推进 → ZEEHO / SPORT）。氮气为等高脉冲环、路线高亮段疾走、高程标记闪动与底部地形剖面波（零灯柱）。7 档显式映射，主副色随档位切换。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "outdoor",
+    "topo",
+    "map",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "TopoTheme.swift",
+  "entry": "drawTopoTheme",
+  "nitroEntry": "drawTopoNitro",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

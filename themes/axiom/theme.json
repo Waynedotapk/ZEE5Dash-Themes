@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "axiom",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Orbit Axiom Hud",
+  "shortTag": "AXIOM",
+  "subtitle": "极简航天姿态仪 · 发丝细线 · 轨道环 · 姿态地平线 · 引力透镜氮气",
+  "description": "极核 AE5i (1024×480) 极简航天姿态仪风格仪表：取消一切厚重金属，只用 1px 钛银细线、120 点轨道环（每 3°）与 r186 反向旋转虚线环；270° 扫角，1.1px 发丝指针贯穿刻度带，速度头为白色光点 + 加速拖尾；只保留 0/20/40/60/80 五个轻字重数字；r108 内盘内置随 leanAngle 倾斜的姿态地平线（端点双珠 + 俯仰刻度）。左翼为细线排版与发丝电量线，右翼为连续发丝功率线。放歌时表盘 93%（400px）右移 cx=626，封面用偏移细框 + 对角角标，EQ 为细线律动，右侧紧凑条全部细线化并保留电量% / 续航 km / 电压 / 档位。SPORT 过场为十字丝展开 + 扩散细环 + 宽字距 ZEEHO 收拢；氮气为引力透镜：表圈发丝脉冲、5 层马赫细环、轨道环上 3 颗粒子加速绕行拖尾、32 根径向刻度、四角角标与上下发丝线，全程无灯柱。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "minimal",
+    "instrument",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "AxiomTheme.swift",
+  "entry": "drawAxiomTheme",
+  "nitroEntry": "drawAxiomNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

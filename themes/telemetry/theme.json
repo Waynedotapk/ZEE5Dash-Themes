@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "telemetry",
+  "version": "2.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Track Telemetry Lab",
+  "shortTag": "TELEMETRY",
+  "subtitle": "Wayne feat. Gemini Neon · 真实时双通道示波器 + 纵 G 加减速条 · 放歌保留示波器 · 底部全宽遥测",
+  "description": "Wayne feat. Gemini Neon 汽车工程级赛道遥测工作站（1024×480）：接入实车 s.speedHistory 车速历史折线与功率/回收双通道实时示波器 + 实时纵 G 加减速条 + 右侧 184px 巨字车速与 Wayne feat. Gemini Neon 铭牌。放歌时左上展开紧凑大字歌词卡，示波器依然完整保留在其下方不消失，配底部全宽五格超大遥测坞、动态满刻度、7 档视觉换色、发车灯 SPORT 过场与遥测扫描氮气。",
+  "author": "Waynedotapk & Gemini Neon",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "telemetry",
+    "racing",
+    "data",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "TelemetryTheme.swift",
+  "entry": "drawTelemetryTheme",
+  "nitroEntry": "drawTelemetryNitro",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

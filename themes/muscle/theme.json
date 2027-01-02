@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "muscle",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Muscle Red Needle",
+  "shortTag": "MUSCLE",
+  "subtitle": "60s 美式肌肉车仪表 · 宽幅镀铬圈 · 黑色盘面 · 亮红粗针",
+  "description": "极核 AE5i (1024×480) 60 年代美式肌肉车仪表：漆黑径向底，居中黑色盘面（宽幅镜面镀铬圈、0–100 每 10 一格共 11 个粗体数字，90 与 100 变红、刻度同步变红，白色内环），亮红粗针配镀铬圆帽，盘心下方 52px 白色速度大字与红色 KM/H（锁止档显示 P/H/N/R）。左右为 3+3 布局：左 BATTERY / RANGE / POWER（功率红字），右 VOLT / TRIP / CLOCK，左上 MUSCLE · AE5i 1969，右上红色速度大字。放歌时表盘保持正中并缩至 90%，左侧紧凑条保留电量% / 续航 / 功率 / 电压 / 行程 / 时钟，右侧歌词卡显示封面、标题、大字歌词与进度。SPORT 过场为 270° 扫弧 + 双横线 + 白 / 红 ZEEHO SPORT 大字。氮气为零灯柱的 270° 扩散脉冲弧、上下速度划痕与指针高频抖动。7 档显式映射。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "retro",
+    "pointer",
+    "muscle",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "MuscleTheme.swift",
+  "entry": "drawMuscleTheme",
+  "nitroEntry": "drawMuscleNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

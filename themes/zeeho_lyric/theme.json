@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "zeeho_lyric",
+  "version": "2.2.0",
+  "minAppVersion": "1.6.8",
+  "name": "Zeeho Lyric",
+  "shortTag": "ZEEHO LYRIC",
+  "subtitle": "左封面歌曲信息 · 右大字歌词 · 四档映射 · 纯黑零泛光",
+  "description": "专为极核 AE5i 6.2 寸 (1024×480) 打造的左右分屏歌词仪表。纯黑 #050608 零泛光底色，顶部精简车速、功率条与电量档位；左侧超大专辑封面、歌曲名、歌手、播放时长与进度条；右侧高辨识度大字多行实时蓝牙歌词与上一句回显，完整映射速牛/外接控制器 4 个档位（ASSIST 冷静钛灰 / ECO 冰玉 / STREET 琥珀扫光 / ZEEHO SPORT 猩红双竖标）；不放歌时自动切回居中大车速极简仪表，内置专属无边柱氮气特效。",
+  "author": "RideSafe Wayne & ZEE5Dash",
+  "authorUrl": "https://github.com/Waynedotapk",
+  "license": "UNLICENSED",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "minimal",
+    "music",
+    "gear",
+    "dualres"
+  ],
+  "entryFile": "ZeehoLyricTheme.swift",
+  "entry": "drawZeehoLyricTheme",
+  "nitroEntry": "drawZeehoLyricNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

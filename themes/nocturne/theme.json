@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "nocturne",
+  "version": "2.2.0",
+  "minAppVersion": "1.6.8",
+  "name": "Nocturne Light Trail",
+  "shortTag": "NOCTURNE",
+  "subtitle": "Wayne feat. Gemini Neon · 午夜高架长曝光车流光轨 · 通透宽幅歌词 · 底部全宽遥测 · 七档换色",
+  "description": "Wayne feat. Gemini Neon 旗舰重铸版午夜高架流光仪表（1024×480）：深蓝午夜城市天际线与微光窗格 + 随真实车速低频拉长飞掠的红/金/青长曝光车灯流光（底栏区自动柔暗护眼）；右上 Wayne feat. Gemini Neon 联名铭牌；高通透宽幅大字歌词舞台 + 底部全宽五格超大遥测坞，完整支持 7 档视觉换色、0–72 km/h 炽红超速提示、1.2s SPORT 过场与流光氮气。",
+  "author": "Waynedotapk & Gemini Neon",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "photo",
+    "night",
+    "warm",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "NocturneTheme.swift",
+  "entry": "drawNocturneTheme",
+  "nitroEntry": "drawNocturneNitro",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "spectra",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Sound Spectra Ring",
+  "shortTag": "SPECTRA",
+  "subtitle": "径向律动光谱盘 · 64 柱速度环 · VU 遥测 · 声谱爆散过场 · 声谱绽放氮气",
+  "description": "极核 AE5i (1024×480) 径向律动光谱仪表：把速度画成一段会呼吸的声谱——环上 64 根径向柱从 r150 基线向上生长，越接近当前车速柱越高，并随实时功率做行波律动（功率越大起伏越猛，驻车时几乎是一条平线）；外圈 r191–199 为 0–80 索引刻度，白色径向读数头指示当前速度；数字 0/20/40/60/80 置于内侧。左翼电量与右翼功率、氮气全部改为竖向 VU 柱。放歌时表盘 93%（400px）右移 cx=626，封面粗刻度条 + 7 柱谱 EQ，右侧紧凑条全 VU 化并保留电量% / 续航 km / 电压 / 档位。SPORT 过场为 64 道猩红柱自盘心爆散 + ZEEHO 白字带青/红双色错位残影（色散）+ 柱体向心收束；氮气为声谱绽放：点亮柱增高并转冰青白尖 + 两圈回声谱柱环旋转扩散 + 3 层马赫环 + 四角括号，无灯柱。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "music",
+    "spectrum",
+    "gear",
+    "dynamic",
+    "dualres"
+  ],
+  "entryFile": "SpectraTheme.swift",
+  "entry": "drawSpectraTheme",
+  "nitroEntry": "drawSpectraNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

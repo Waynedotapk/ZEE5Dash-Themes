@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "outrun",
+  "version": "2.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Gemini Neon",
+  "shortTag": "NEON",
+  "subtitle": "24h 朝阳/落日/霓虹月 · 0–72km/h 车速霓虹变色 · 护眼低频高速网格 · 通透玻璃歌词大屏",
+  "description": "Wayne feat. Gemini Neon —— 为极核 AE5i（原生 1024×480 / 1024×600 双分辨率）深度重铸的霓虹合成波通勤座舱。背景天象跟随实时时间与季节日照自动演进（清晨朝阳 → 午后晴空 → 经典条纹落日 → 深夜霓虹弯月与流星）；透视霓虹高速网格采用真实车速积分（0 km/h 驻车静止、随车速低频丝滑推进并带近景柔暗防晃眼）；右锚巨型速度数字与右上 Wayne feat. Gemini Neon 联名铭牌按 0–72 km/h 实车曲线同步霓虹升温（冰青 → 紫粉 → 橙金 → 炽红白芯色散）；全系 7 档视觉色彩联动，音乐态采用高通透玻璃宽幅大字歌词舞台 + 底部全宽五格超大遥测坞，保留 1.2s SPORT 霓虹百叶过场与夕阳耀斑氮气。",
+  "author": "Waynedotapk & Gemini Neon",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "retro",
+    "synthwave",
+    "neon",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "OutrunTheme.swift",
+  "entry": "drawOutrunTheme",
+  "nitroEntry": "drawOutrunNitro",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

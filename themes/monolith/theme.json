@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "monolith",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Monolith Shutter Dial",
+  "shortTag": "MONOLITH",
+  "subtitle": "闸门隧道工业盘 · 30 块闸板光圈 · 精密内弧 · 铭牌标签 · 过载波氮气",
+  "description": "极核 AE5i (1024×480) 重工业闸门隧道风格仪表：30 块厚重梯形闸板（r170–212，三段折面）拼成光圈表圈，速度不是画弧线而是把闸板一块块点亮，头部数块向白热过渡；内圈用 r135 精密细弧与 r142–158 刻度保持精度感；数字 0/20/40/60/80 在 r122。底部闸位坞显示 4 格厚块（P/H/R/N 显示字母）。左翼标签做成压印铭牌（深色底板 + 2.5px 档位色左标），电量 5 格厚块，2px 结构分隔条 + 档位色端帽；右翼为 12px 厚块功率条与块状氮气。放歌时表盘 93%（400px）右移 cx=626，封面上方粗刻度条 + 5px 粗刃歌词引导条，右侧紧凑条全部块状化并保留电量% / 续航 km / 电压 / 档位。SPORT 过场为 6 片横向闸板自上下合拢至缝 + ZEEHO 重压砸入 + 闸板向两侧滑开；氮气为闸板过载波：青色波峰逐块追尾扫过 30 块闸板 + 两圈分段装甲冲击环 + 上下 3 道排气格栅 + 外缘 30 根闸板缝刻度，无灯柱。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "industrial",
+    "mechanical",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "MonolithTheme.swift",
+  "entry": "drawMonolithTheme",
+  "nitroEntry": "drawMonolithNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

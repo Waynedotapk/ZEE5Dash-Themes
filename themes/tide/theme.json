@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tide",
+  "version": "1.2.0",
+  "minAppVersion": "1.6.8",
+  "name": "Liquid Tide Gauge",
+  "shortTag": "TIDE",
+  "subtitle": "流体仪表 · 横向液面管即速度 · 等高线 · 潮涌过场 · 涌浪泡沫氮气",
+  "description": "极核 AE5i (1024×480) 流体仪表：无环无针，218px 细体速度数字右对齐锚定，整屏横向液面管即速度表——液位从管左端向右生长并随 7 档主色变化（ASSIST 钛灰 / ECO 冰玉 / STREET 琥珀 / ZEEHO SPORT 绯红 / H 坡道冰蓝 / P 驻车冷钢灰 / R 倒车铜橙），液面顶部有波动高光与发光浪尖头，下方 0/20/40/60/80 潮位刻度，背景有随档位染色的缓慢漂移等高线。骑行态左栏为 GEAR 标签、档位名与 BATTERY / RANGE / POWER / VOLT / TRIP 五行数据。放歌时液面管左端收缩让位：左侧紧凑条保留电量% / 续航 km / 功率 / 电压 / 行程 / 时钟，中间为封面 + 浮在液面上方的歌词与进度线，速度字缩至 90%（196px）仍居右侧。切入 SPORT 触发 1.15s 潮涌过场（绯红潮水带浪峰倒灌满屏 → 细体 ZEEHO / SPORT → 退潮）。氮气为 5 条涌浪线横扫 + 底部抬升涌浪 + 浪尖泡沫扩散（零灯柱）。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "fluid",
+    "minimal",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "TideTheme.swift",
+  "entry": "drawTideTheme",
+  "nitroEntry": "drawTideNitro",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

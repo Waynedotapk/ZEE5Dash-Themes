@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "night_rotor",
+  "version": "1.3.0",
+  "minAppVersion": "1.6.8",
+  "name": "Night Rotor",
+  "shortTag": "NIGHT ROTOR",
+  "subtitle": "航空涡轮表盘 · 功率涡轮 · 七档金属(含R/H/P) · 大表盘歌词舞台 · 专属氮气",
+  "description": "极核 AE5i (1024×480) 原创满幅航空涡轮机械仪表：中央 46 片涡轮叶片在驻车时完全静止，行驶中按实时输出功率联动加速（功率越大转速越快、倒车自动反转）并按档位色点亮；0–80 km/h 细刻度与短刃发光指针；72 段拉丝金属表圈随七档切换工艺（ASSIST 钛灰 / ECO 冰翠 / STREET 琥珀 / ZEEHO SPORT 绯红 / H 坡道驻车冰蓝 / P 驻车锁止冷钢灰 / R 倒车铜橙）。放歌时表盘保持 93% 超大直径（400px），左侧呈现大封面 + 大字蓝牙歌词，右侧自动切换紧凑电量/续航/功率遥测条；切入 SPORT 触发三幕机械过场，氮气为不遮表的表圈脉冲 + 速度线叠加。",
+  "author": "MUSE",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "mechanical",
+    "racing",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "NightRotorTheme.swift",
+  "entry": "drawNightRotorTheme",
+  "nitroEntry": "drawNightRotorNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

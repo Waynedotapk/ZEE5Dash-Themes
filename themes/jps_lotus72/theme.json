@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "jps_lotus72",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Jps Lotus 72d",
+  "shortTag": "LOTUS",
+  "subtitle": "JPS · LOTUS 72D · 黑金双腰线 + 7 颗换挡灯大表 + 金框 F1 数码速度窗 · 动态满刻度 · 七档映射",
+  "description": "1972 F1 冠军车 Team Lotus 72D 经典黑金涂装。左金圈功率大表配 7 颗换挡灯，右金框巨字 F1 数码速度窗，底部五格黑金大字遥测带，完整支持七档映射、音乐歌词大卡与专属氮气特效。",
+  "author": "Waynedotapk & MUSE",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "racing",
+    "mechanical",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "JpsLotus72Theme.swift",
+  "entry": "drawJpsLotus72Theme",
+  "nitroEntry": "drawJpsLotus72Nitro",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "op",
+  "version": "1.2.0",
+  "minAppVersion": "1.6.8",
+  "name": "Cobalt Op Wave",
+  "shortTag": "OP",
+  "subtitle": "欧普艺术 · 象牙白 + 黑波纹光栅 + 克莱因钴蓝圆盘 · 冲击环氮气",
+  "description": "极核 AE5i (1024×480) 欧普艺术浅色仪表（appearance: light）：象牙白底，右半屏 20 条黑色波纹光栅随 ctx.now 缓缓流动（氮气时振幅加大、流速加快），右侧朱红圆盘（带投影与黑描边）内 200px 象牙白速度字，音乐态圆盘缩小右移至 cx≈858 且速度字缩至 90%（180px）。左侧整块干净象牙白：OP · GEAR 标签、粗体档位名、档位色下划色块、点线引导的五行数据（电量 / 续航 / 功率 / 电压 / 行程）与 OPTICAL ART 落款。全屏仅黑 / 象牙白 / 朱红三色，圆盘颜色随 7 档切换（SPORT 档转为黑盘象牙字）。放歌时左侧紧凑条与中栏歌词卡为象牙白卡 + 黑描边，完整保留电量% / 续航 / 功率 / 电压 / 行程 / 时钟。切入 SPORT 触发 1.2s 过场（波纹加速 → 中央圆盘放大并显示 ZEEHO / SPORT → 圆盘吞没画面硬切）。氮气为黑 / 红交替同心冲击环、20 根径向闸片、上下黑红快门与左右速度条（零灯柱）。7 档显式映射。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "light",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "opart",
+    "light",
+    "graphic",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "OpTheme.swift",
+  "entry": "drawOpTheme",
+  "nitroEntry": "drawOpNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

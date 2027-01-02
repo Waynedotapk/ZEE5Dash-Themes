@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "marlboro_mp4",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Marlboro Mclaren Mp4",
+  "shortTag": "SENNA",
+  "subtitle": "MARLBORO · McLAREN MP4/4 · 塞纳 #12 致敬版 · 巴西头盔斜带 + 全幅碳纤 F1 大屏 · 七档映射",
+  "description": "致敬 1988 F1 冠军车 McLaren MP4/4 与车神 Ayrton Senna #12。左侧红白斜切 + 塞纳黄绿蓝头盔条纹 + 名言，右侧 604×390 全幅碳纤维 F1 遥测座舱屏（15 颗宽幅换挡灯 + 164px 巨字车速 + 12 段油门条），支持音乐歌词大卡与专属氮气。",
+  "author": "Waynedotapk & MUSE",
+  "license": "GPL-3.0-only",
+  "appearance": "light",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "racing",
+    "digital",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "MarlboroMp4Theme.swift",
+  "entry": "drawMarlboroMp4Theme",
+  "nitroEntry": "drawMarlboroMp4Nitro",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

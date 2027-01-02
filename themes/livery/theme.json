@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "livery",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Gulf Racing Livery",
+  "shortTag": "LIVERY",
+  "subtitle": "赛车涂装 · 深海军蓝 + 信号橙斜带 · 白色号牌 + 斜切速度字 · 方格旗",
+  "description": "极核 AE5i (1024×480) 赛车涂装仪表：深海军蓝渐变底，一道信号橙斜带（带白 / 青双细线、氮气时随呼吸加宽）贯穿全屏，左上两道装饰细斜线，底边 64 格黑白方格旗随 ctx.now 缓慢滚动。右侧白色赛车号牌（圆角 20、深色硬投影、橙色头尾色带）：ZEEHO RACING / 档位编号、228px 斜切深蓝渐变速度字（音乐态号牌右移缩至 300px 高、速度字 90%）、KM/H 与 AE5i · 1024×480。左侧 LIVERY 标签、大号档位名、档位色下划块、方块项目符的五排数据（电量 / 续航 / 功率 / 电压 / 行程）与 ZEEHO RACING 落款。放歌时左侧紧凑条与中栏歌词卡为深蓝卡并完整保留电量% / 续航 / 功率 / 电压 / 行程 / 时钟。切入 SPORT 触发 1.2s 过场（三条斜带扫过 → 深蓝横幅 + 小方格旗 + ZEEHO / SPORT → 退场）。氮气为斜带冲刺、斜向速度线、底部方格旗频闪与橙青渐变顶边（零灯柱）。7 档显式映射，主副色随档位切换。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "racing",
+    "livery",
+    "gear",
+    "music",
+    "bold",
+    "dualres"
+  ],
+  "entryFile": "LiveryTheme.swift",
+  "entry": "drawLiveryTheme",
+  "nitroEntry": "drawLiveryNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

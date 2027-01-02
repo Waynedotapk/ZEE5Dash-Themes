@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "vanta",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Vanta Steel Chrono",
+  "shortTag": "VANTA",
+  "subtitle": "黑钢计时码表 · 三爪卡钳 · 300° 全景扫角 · 激光开缝过场 · 无柱氮气",
+  "description": "极核 AE5i (1024×480) 原创满幅黑钢计时码表仪表：300° 全景扫角（0 在左下 / 80 在右下），0/20/40/60/80 大号刻度数字；96 段拉丝金属表圈随 7 档变色（ASSIST 钛灰 / ECO 冰翠 / STREET 琥珀 / ZEEHO SPORT 绯红 / H 坡道驻车冰蓝 / P 驻车锁止冷钢灰 / R 倒车铜橙），12/4/8 点三枚卡钳爪内嵌径向 LED 缝；悬浮菱形光标沿刻度带飞行并带加速拖尾；底部缺口嵌入 NITRO 罐量弧；112px 内盘含随倾角倾斜的地平线。放歌时表盘保持 93% 超大直径（400px）右移至 cx=626，左侧为封面 + 大字蓝牙歌词舞台，右侧紧凑条保留电量% / 续航 km / 电压 / 档位 / 功率 / NITRO / 行程。切入 SPORT 触发 1.15s 三幕过场（黑场幽灵 4 + 上下激光开缝 → 金属扫光掠过 ZEEHO 字标 → 斜向速度线退场），氮气为表圈脉冲环 + 马赫环 + 速度弧彗星 + 两侧速度线 + 四角括号（零灯柱）。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "mechanical",
+    "racing",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "VantaTheme.swift",
+  "entry": "drawVantaTheme",
+  "nitroEntry": "drawVantaNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

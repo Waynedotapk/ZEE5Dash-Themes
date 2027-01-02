@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "rocket",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Retro Rocket 50s",
+  "shortTag": "ROCKET",
+  "subtitle": "50s 美式巡航仪表 · 湖水绿车漆 + 镀铬饰条 · 白盘 · 镀铬针红针尖",
+  "description": "极核 AE5i (1024×480) 50 年代美式巡航车仪表（浅色主题）：湖水绿径向车漆底，顶底两道镀铬饰条，居中白盘大表（宽幅镀铬圈、青色内环、深青刻度与 0–100 每 20 数字），镀铬针身 + 红针尖 + 镀铬大圆帽；6 点位镀铬描边胶囊窗显示 34px 深青速度字与 KM/H（锁止档显示 P/H/N/R）。左右 3+3 布局：左 BATTERY / RANGE / POWER，右 VOLT / TRIP / CLOCK，左上 ROCKET · 1957，右上象牙白速度大字。放歌时表盘保持正中并缩至 90%，左侧紧凑条（深青卡）与右侧歌词卡（深青卡）保留全部数据与歌词。SPORT 过场为 270° 扫弧 + 双横线 + 象牙白 / 红色 ZEEHO SPORT。氮气为零灯柱的 270° 扩散脉冲弧、上下速度划痕与指针抖动。7 档显式映射。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "light",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "retro",
+    "pointer",
+    "light",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "RocketTheme.swift",
+  "entry": "drawRocketTheme",
+  "nitroEntry": "drawRocketNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

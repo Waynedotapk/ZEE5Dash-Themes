@@ -1,22 +1,47 @@
 {
   "schemaVersion": 1,
   "id": "solar_eclipse",
-  "version": "1.0.1",
-  "minAppVersion": "1.8.0",
+  "version": "1.1.0",
+  "minAppVersion": "1.8.17",
   "name": "Solar Eclipse",
   "shortTag": "ECLIPSE",
-  "subtitle": "Astra × Wayne feat. Gemini Neon · 7 档变色日蚀与光轨公路 · 动态内圈满刻度 · 回收极光 · 加宽通透歌词",
+  "subtitle": "Astra × Wayne feat. Gemini Neon · 原生 480/600 双分辨率 · 7 档变色日蚀与光轨公路 · 动态内圈满刻度 · 回收极光",
   "author": "Astra & Waynedotapk",
   "license": "GPL-3.0-only",
   "appearance": "dark",
-  "brands": ["all"],
-  "screens": ["all"],
-  "tags": ["scifi", "eclipse", "dial", "weather", "gear", "music"],
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "scifi",
+    "eclipse",
+    "dial",
+    "weather",
+    "gear",
+    "music",
+    "dualres"
+  ],
   "entry": "drawSolarEclipseTheme",
   "nitroEntry": "drawSolarEclipseNitro",
   "nitroOpaqueTakeover": false,
   "entryFile": "SolarEclipseTheme.swift",
-  "assets": ["bg.webp", "bg_cyan.webp", "bg_mint.webp", "bg_lime.webp", "bg_amber.webp", "bg_neutral.webp"],
+  "assets": [
+    "bg.webp",
+    "bg_cyan.webp",
+    "bg_mint.webp",
+    "bg_lime.webp",
+    "bg_amber.webp",
+    "bg_neutral.webp",
+    "bg_600.webp",
+    "bg_cyan_600.webp",
+    "bg_mint_600.webp",
+    "bg_lime_600.webp",
+    "bg_amber_600.webp",
+    "bg_neutral_600.webp"
+  ],
   "capabilities": {
     "reactive": true,
     "navigation": false,

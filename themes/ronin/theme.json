@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "ronin",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Ronin Blade Dial",
+  "shortTag": "RONIN",
+  "subtitle": "刀刃式竞速盘 · 240° 开口 · 宽刃速度带 · 斜切分区 · 斩线氮气",
+  "description": "极核 AE5i (1024×480) 刀刃式竞速仪表：240° 开口表盘（150°→390°），底部留 120° 刀喉；r206 处 12px 宽刃速度带由暗轨 + 档位色填充 + 外缘白色刃口线构成，速度头为白色刃尖三角并带加速拖尾；内圈 r152 精密细弧；斜体重字（skew 0.12–0.14）贯穿全屏。刀喉内正向档显示 4 格斜切刃条，P/H/R/N 显示大字母。左右两翼的标签、档位条、电量条、功率条、氮气条全部斜切化。放歌时表盘 93%（400px）右移 cx=626，歌词引导条为斜切刃条，右侧紧凑条全斜切分段并保留电量% / 续航 km / 电压 / 档位。SPORT 过场为单刃斜斩 + 色散重字（1.05s 更短促）；氮气为全屏斜向斩线（自动避开表盘圆，不遮核心读数）+ 表圈两层反向刃弧 + 刃口充能，无灯柱。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "racing",
+    "blade",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "RoninTheme.swift",
+  "entry": "drawRoninTheme",
+  "nitroEntry": "drawRoninNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

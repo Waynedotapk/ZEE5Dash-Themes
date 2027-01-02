@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "walnut",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "British Walnut Dial",
+  "shortTag": "WALNUT",
+  "subtitle": "60s 英伦豪华仪表 · 胡桃木纹仪表台 · 奶油盘面 · 四枚镀铬拨杆开关",
+  "description": "极核 AE5i (1024×480) 60 年代英伦豪华车仪表：整屏胡桃木纹仪表台（38 道正弦木纹曲线 + 暗角），居中奶油盘面表（细镀铬圈、衬线刻度与 0–100 每 20 数字），黑针红尖 + 镀铬圆帽；6 点位内凹数码窗显示 32px 速度字与 KM/H（锁止档显示 P/H/N/R）。左右 3+3 布局：左 BATTERY / RANGE / POWER，右 VOLT / TRIP / CLOCK，左右下方各两枚镀铬拨杆开关（LIGHTS / WIPER / HEAT / FOG，带标签），底部斜体落款。放歌时表盘保持正中并缩至 90%，左侧紧凑条与右侧歌词卡为木色深棕卡并保留全部数据与歌词。SPORT 过场为 270° 扫弧 + 双横线 + 奶油 / 金色衬线 ZEEHO SPORT。氮气为零灯柱的 270° 扩散脉冲弧、上下速度划痕，并点亮四枚拨杆指示灯。7 档显式映射。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "retro",
+    "pointer",
+    "wood",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "WalnutTheme.swift",
+  "entry": "drawWalnutTheme",
+  "nitroEntry": "drawWalnutNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

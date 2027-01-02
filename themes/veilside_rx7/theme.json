@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "veilside_rx7",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Veilside Mazda Rx7",
+  "shortTag": "ROTARY",
+  "subtitle": "日落橙黑宽体三联大表 · 高转 13B 三角转子（正转/0功率静止/回收反转）· 动态满刻度 · 七档映射",
+  "description": "日落橙与曜石黑宽体切割三联性能表盘（纯视觉无车名干扰）。左表内置与实时功率双向联动的高转三角转子（含 3× 偏心轴内齿与动态残影拖尾：正功率狂飙正转、0 kW 完全静止、动能回收切青光反转），中表 164px 大车速，右表大号电量续航，完整支持七档映射、音乐歌词大卡与专属氮气。",
+  "author": "Waynedotapk & MUSE",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "racing",
+    "mechanical",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "VeilsideRx7Theme.swift",
+  "entry": "drawVeilsideRx7Theme",
+  "nitroEntry": "drawVeilsideRx7Nitro",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

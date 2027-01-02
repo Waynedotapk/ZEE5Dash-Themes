@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "material_weather",
+  "version": "1.1.0",
+  "minAppVersion": "1.8.0",
+  "name": "Material Weather",
+  "shortTag": "M3",
+  "subtitle": "Wayne feat. Gemini Neon · Material 3 Expressive 动态色调 · 花瓣太阳与胶囊雨滴 · 右置车速",
+  "author": "Waynedotapk & Gemini Neon",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "weather",
+    "material",
+    "minimal",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entry": "drawMaterialWeatherTheme",
+  "nitroEntry": "drawMaterialWeatherNitro",
+  "nitroOpaqueTakeover": false,
+  "entryFile": "MaterialWeatherTheme.swift",
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": true,
+    "usesGear": true,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

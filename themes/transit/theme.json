@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "transit",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Metro Transit Line",
+  "shortTag": "TRANSIT",
+  "subtitle": "夜间线路图 · 03 号线主干 · 站点圆点 · 线路徽章 · 干线冲刺氮气",
+  "description": "极核 AE5i (1024×480) 夜间交通线路图仪表：近黑底 + 细经纬网格，三条彩色夜间线路（黄 / 青 / 紫）斜穿画面并带站点圆环与夜班车光点；左侧 03 号线主干：圆形线路徽章（显示当前档位编号或 P/H/N/R）、大号档位名、五个站点对应 BATTERY / RANGE / POWER / VOLT / TRIP，底部 01–04 档位图例。右侧 238px 巨型速度字带深色描边光晕与档位色霓虹重影，下方 KM/H 胶囊（锁止档显示 PARK · LOCKED 等状态条），右缘 14 格速度刻度。放歌时左侧保留完整紧凑条（电量% / 续航 / 功率 / 电压 / 行程 / 时钟），中栏为线路图风格歌词卡，速度字缩至 90%（214px）仍居右。切入 SPORT 触发 1.2s 过场（三条线路从两侧展开 → 站徽与 ZEEHO SPORT 大字 → 收束）。氮气为三条干线冲刺、右区站点圆环脉冲、车辆光条与上下灯带（零灯柱）。7 档显式映射，主色随档位切换。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "transit",
+    "network",
+    "graphic",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "TransitTheme.swift",
+  "entry": "drawTransitTheme",
+  "nitroEntry": "drawTransitNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

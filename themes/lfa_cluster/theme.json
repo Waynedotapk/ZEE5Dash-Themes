@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "lfa_cluster",
+  "version": "2.3.0",
+  "minAppVersion": "1.6.8",
+  "name": "Lfa Metal Ring",
+  "shortTag": "LFA METAL",
+  "subtitle": "CNC 拉丝金属滑环 · 七档材质 (含R/H/P) · Sport 动画 · 滑环歌词",
+  "description": "极核 AE5i (原生 1024×480 / 1024×600 双分辨率) 原生满幅 CNC 金属质感滑环仪表。保留标志性 6 层拉丝金属倒角圆环与五阶柔和光弧，完整支持档位映射且不同档位呈现专属金属工艺：ECO 冷淬冰青钛银 / STREET 香槟钛金枪灰 / ZEEHO SPORT 黑曜锻造黑钛 + 阳极绯红倒角（切入触发三幕机械过场动画），1 档推车档保持极简原色钛灰；放歌时圆环真实右滑让出 108×108 大封面歌词舞台，内置醒目无边柱马赫环氮气特效。",
+  "author": "RideSafe Wayne & ZEE5Dash",
+  "authorUrl": "https://github.com/Waynedotapk",
+  "license": "UNLICENSED",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "mechanical",
+    "racing",
+    "gear",
+    "dualres"
+  ],
+  "entryFile": "LfaClusterTheme.swift",
+  "entry": "drawLfaClusterTheme",
+  "nitroEntry": "drawLfaClusterNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": true,
+    "mapBackdrop": true,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

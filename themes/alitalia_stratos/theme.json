@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "alitalia_stratos",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Alitalia Lancia Stratos",
+  "shortTag": "STRATOS",
+  "subtitle": "ALITALIA · LANCIA STRATOS · 意航绿红楔形拉力涂装 + 三区大字表舱 · 动态满刻度 · 七档映射",
+  "description": "1974–76 WRC 三连冠 Lancia Stratos 经典 Alitalia 意航白绿红楔形涂装。左功率表与音乐歌词大卡、中央动态满刻度大表盘、右侧领航员大字电量续航舱，完整支持七档映射与三色拉力氮气。",
+  "author": "Waynedotapk & MUSE",
+  "license": "GPL-3.0-only",
+  "appearance": "light",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "racing",
+    "mechanical",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "AlitaliaStratosTheme.swift",
+  "entry": "drawAlitaliaStratosTheme",
+  "nitroEntry": "drawAlitaliaStratosNitro",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

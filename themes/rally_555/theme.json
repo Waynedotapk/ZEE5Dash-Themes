@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "rally_555",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Rally Subaru 555",
+  "shortTag": "RALLY",
+  "subtitle": "拉力蓝黄 10 颗顶置换挡灯 + 金边居中大表 + 左右超大遥测卡 · 动态满刻度 · 七档映射",
+  "description": "经典拉力蓝与荧光黄配色三联仪表（纯视觉无车名干扰）。顶置 10 颗换挡提示灯，中央金边大号速度表（r=172），左右超大字号功率/电压与电量/续航拉力领航卡，完整支持动态满刻度、七档映射、音乐歌词大卡与专属氮气。",
+  "author": "Waynedotapk & MUSE",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "racing",
+    "mechanical",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "Rally555Theme.swift",
+  "entry": "drawRally555Theme",
+  "nitroEntry": "drawRally555Nitro",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

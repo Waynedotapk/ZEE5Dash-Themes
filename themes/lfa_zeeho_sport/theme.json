@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "lfa_zeeho_sport",
+  "version": "3.5.0",
+  "minAppVersion": "1.6.8",
+  "name": "Zeeho Gear",
+  "shortTag": "ZEEHO GEAR",
+  "subtitle": "大字满幅机械圆盘 · 放歌大封面滑移歌词 · 醒目马赫环氮气",
+  "description": "极核 AE5i (原生 1024×480 / 1024×600 双分辨率) 原生满幅专属 ZEEHO GEAR 机械仪表。支持速牛/外接控制器完整 4 档映射（1=ASSISTANT、2=ECO、3=STREET、4=ZEEHO SPORT），纯黑零泛光 OLED 负空间，ChakraPetch-Bold 机甲金属拉丝字体，完整 -1.5kW 动能回收刻度与每档专属五阶功率色域，0 km/h 驻车极简只留圆环、起步错峰进场，切入 ZEEHO SPORT 触发三幕机械过场与四段式分体机甲圆环，内置专属无边柱马赫环氮气特效。",
+  "author": "RideSafe Wayne & ZEE5Dash",
+  "authorUrl": "https://github.com/Waynedotapk",
+  "license": "UNLICENSED",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "mechanical",
+    "racing",
+    "gear",
+    "dualres"
+  ],
+  "entryFile": "LfaZeehoSportTheme.swift",
+  "entry": "drawLfaZeehoSportTheme",
+  "nitroEntry": "drawLfaZeehoSportNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": true,
+    "mapBackdrop": true,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": true
+  },
+  "mirrors": []
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "gt",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Euro Gt Dial",
+  "shortTag": "GT",
+  "subtitle": "60s 欧洲 GT 速度表 · 镀铬三层圈 · 象牙白衬线盘 · 滚轮字窗",
+  "description": "极核 AE5i (1024×480) 60 年代欧洲经典 GT 跑车速度表：深棕皮革底 + 上下两道缝线，居中象牙白衬线盘面（镀铬三层表圈、82 以上红色警示弧、0–100 共 11 个衬线刻度数字、细密刻度），红色细针配镀铬圆帽，6 点位四格机械滚轮字窗显示 0 + 三位速度（锁止档显示 P/H/N/R 大字）。左右为衬线体 3+3 布局：左 BATTERY / RANGE / POWER，右 VOLT / TRIP / CLOCK，左上 GT · 1967，右上红色速度大字，底部斜体落款。放歌时表盘保持在正中并缩至 90%，左侧紧凑条保留电量% / 续航 / 功率 / 电压 / 行程 / 时钟，右侧歌词卡显示封面、标题、大字歌词与进度，指针照常摆动。SPORT 过场为表针 270° 扫弧 + 双色横线 + 衬线 ZEEHO SPORT 字幕。氮气为零灯柱的 270° 扩散脉冲弧、上下速度划痕与指针高频抖动。7 档显式映射（-3=P / -2=H / -1=R / 0=N / 1..4）。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "retro",
+    "pointer",
+    "classic",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "GtTheme.swift",
+  "entry": "drawGtTheme",
+  "nitroEntry": "drawGtNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

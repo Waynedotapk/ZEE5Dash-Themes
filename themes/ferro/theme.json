@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ferro",
+  "version": "2.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Liquid Ferro Spike",
+  "shortTag": "FERRO",
+  "subtitle": "Wayne feat. Gemini Neon · 功率/回收双物理液态磁流体 · 通透宽幅歌词 · 底部全宽遥测 · 七档换色",
+  "description": "Wayne feat. Gemini Neon 旗舰重铸版液态磁流体仪表（1024×480）：中央实时磁流体金属球随功率与动能回收呈现双物理形态（0 kW 静谧黑镜液面、正功率越高爆发越锋利的液态金属尖刺、动能回收切冰青向心引力波纹、放歌叠加声波律动）；右上 Wayne feat. Gemini Neon 联名铭牌；高通透宽幅大字歌词舞台 + 底部全宽五格超大遥测坞，完整支持 7 档视觉换色、1.2s SPORT 磁爆过场与磁刺氮气。",
+  "author": "Waynedotapk & Gemini Neon",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "material",
+    "ferrofluid",
+    "dark",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "FerroTheme.swift",
+  "entry": "drawFerroTheme",
+  "nitroEntry": "drawFerroNitro",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

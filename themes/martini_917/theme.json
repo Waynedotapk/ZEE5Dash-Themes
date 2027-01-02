@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "martini_917",
+  "version": "1.2.0",
+  "minAppVersion": "1.6.8",
+  "name": "Martini Porsche 917",
+  "shortTag": "917",
+  "subtitle": "MARTINI RACING · PORSCHE 917 · 象牙白三色赛车带 + 黑色三联大表舱 · 动态满刻度 · 七档映射",
+  "description": "1971 Le Mans 冠军 Porsche 917 经典 Martini 三色条纹涂装。大字优化黑底三联表舱（左功率 / 中巨字速度 / 右电量续航）配底边大号遥测栏，完整支持七档映射、音乐歌词大卡与专属氮气特效。",
+  "author": "Waynedotapk & MUSE",
+  "license": "GPL-3.0-only",
+  "appearance": "light",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "racing",
+    "mechanical",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "Martini917Theme.swift",
+  "entry": "drawMartini917Theme",
+  "nitroEntry": "drawMartini917Nitro",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

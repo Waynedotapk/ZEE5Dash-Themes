@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "asphalt",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Asphalt Road Line",
+  "shortTag": "ASPHALT",
+  "subtitle": "路面标线 · 沥青黑 + 路漆白 + 交通黄 · 路线盾牌 · 车道虚线氮气",
+  "description": "极核 AE5i (1024×480) 俯视沥青路面仪表：径向沥青底 + 230 颗颗粒噪点、路缘白线、两道弯道胎痕；底部黄色车道虚线随 ctx.now 持续流动。右侧 254px 路漆白速度字带喷涂投影与档位色辉光，下方黄色实线与 KM/H（音乐态缩至 90%＝228px 仍居右）。左侧为绿色路线盾牌 03（锁止档显示 P/H/N/R）、MUSE ROUTE / LANE 03 注记、刷在路面上的大号档位名、白色标线 + 档位色短标、五行虚线引导数据（电量 / 续航 / 功率 / 电压 / 行程）与三枚依次呼吸的黄色导向箭头。放歌时左侧紧凑条与中栏歌词卡为深色路面卡并完整保留电量% / 续航 / 功率 / 电压 / 行程 / 时钟。切入 SPORT 触发 1.2s 过场（车道虚线拉丝 → 黄黑警示带从左侧滑入并显示 ZEEHO / SPORT → 滑出）。氮气为底部胎痕黑烟、拉丝车道虚线、全亮导向箭头、路面碎屑与路缘闪白（零灯柱）。7 档显式映射，主色随档位切换。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "road",
+    "graphic",
+    "bold",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "AsphaltTheme.swift",
+  "entry": "drawAsphaltTheme",
+  "nitroEntry": "drawAsphaltNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

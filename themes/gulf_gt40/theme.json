@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "gulf_gt40",
+  "version": "1.2.0",
+  "minAppVersion": "1.6.8",
+  "name": "Gulf Ford Gt40",
+  "shortTag": "GT40",
+  "subtitle": "GULF OIL · FORD GT40 · 粉蓝竖橙双大表 + 四联大字数据舱 · 动态满刻度 · 七档映射",
+  "description": "1968/69 Le Mans 冠军 Ford GT40 经典海湾粉蓝橙涂装。左功率大表 + 右动态满刻度速度大表 + 居中橙条四联大字遥测舱，6.2 寸大字优化，完整支持七档映射、音乐歌词大卡与专属氮气特效。",
+  "author": "Waynedotapk & MUSE",
+  "license": "GPL-3.0-only",
+  "appearance": "light",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "racing",
+    "mechanical",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "GulfGt40Theme.swift",
+  "entry": "drawGulfGt40Theme",
+  "nitroEntry": "drawGulfGt40Nitro",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

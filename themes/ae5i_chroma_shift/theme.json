@@ -1,17 +1,30 @@
 {
   "schemaVersion": 1,
   "id": "ae5i_chroma_shift",
-  "version": "1.0.0",
-  "minAppVersion": "1.8.16",
+  "version": "1.1.0",
+  "minAppVersion": "1.8.17",
   "name": "AE5i Chroma Shift",
   "shortTag": "CHROMA",
-  "subtitle": "Wayne feat. Gemini Neon · 实车三合一速度×档位切机位 · 7 档纯血小米车漆 · 60 FPS 双轮真转 · 追尾小仪表画中画",
+  "subtitle": "Wayne feat. Gemini Neon · 原生 480/600 双分辨率 · 速度×档位切机位 · 7 档小米车漆 · 60 FPS 双轮真转",
   "author": "Waynedotapk & Gemini Neon",
   "license": "GPL-3.0-only",
   "appearance": "dark",
-  "brands": ["all"],
-  "screens": ["all"],
-  "tags": ["ae5i", "xiaomi", "gear", "wheels", "weather", "music", "custom"],
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "ae5i",
+    "xiaomi",
+    "gear",
+    "wheels",
+    "weather",
+    "music",
+    "custom",
+    "dualres"
+  ],
   "entry": "drawAE5iChromaShiftTheme",
   "nitroEntry": "drawAE5iChromaShiftNitro",
   "nitroOpaqueTakeover": false,
@@ -28,6 +41,17 @@
     "rp_3.webp",
     "mt_s.webp",
     "mt_r.webp",
+    "vf_p_600.webp",
+    "vf_h_600.webp",
+    "vf_1_600.webp",
+    "vf_2_600.webp",
+    "vf_3_600.webp",
+    "vf_s_600.webp",
+    "rp_1_600.webp",
+    "rp_2_600.webp",
+    "rp_3_600.webp",
+    "mt_s_600.webp",
+    "mt_r_600.webp",
     "preview.webp"
   ],
   "capabilities": {

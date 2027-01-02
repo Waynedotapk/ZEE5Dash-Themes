@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "grid",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Swiss Grid Type",
+  "shortTag": "GRID",
+  "subtitle": "瑞士字体排印 · 巨型右锚速度字 · 双色套印块 · 错版过场 · 套印溢出氮气",
+  "description": "极核 AE5i (1024×480) 瑞士字体排印风格仪表：彻底取消表圈与指针，340px 级巨型速度数字右对齐锚定为画面主体，背后垫随 7 档换色的双色套印块（ASSIST 钛灰 / ECO 青绿 / STREET 琥珀＋青 / ZEEHO SPORT 绯红＋金 / H 坡道冰蓝 / P 驻车冷钢灰 / R 倒车铜橙）与套印重叠区，五根发丝网格竖线贯穿全屏。骑行态左栏为档位大字（HILL HOLD / ZEEHO SPORT 自动两行）与 BATTERY / RANGE / POWER / VOLT / TRIP 五行数据。放歌时网格竖线滑动重排：左侧紧凑条保留电量% / 续航 km / 功率 / 电压 / 行程 / 时钟，中间为封面 + 海报级大字歌词舞台，巨型速度字缩至 90%（306px）仍居右侧。切入 SPORT 触发 1.20s 套印错版过场（绯红/金色板合拢 → 黑字 ZEEHO SPORT 重影对准 → 色板滑开）。氮气为上下套印色带溢出 + 右区速度发丝线 + 四角套准十字（零灯柱）。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "typographic",
+    "swiss",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "GridTheme.swift",
+  "entry": "drawGridTheme",
+  "nitroEntry": "drawGridNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}

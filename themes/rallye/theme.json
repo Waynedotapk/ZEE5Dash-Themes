@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "rallye",
+  "version": "1.1.0",
+  "minAppVersion": "1.6.8",
+  "name": "Group 4 Rallye",
+  "shortTag": "RALLYE",
+  "subtitle": "70s 拉力赛车仪表 · 哑光石墨黑 + 白盘红区 · 橙针 · 03 门牌与三枚辅助灯",
+  "description": "极核 AE5i (1024×480) 70 年代拉力赛车仪表：哑光石墨黑仪表台（细斜纹 + 底部黄 / 红拉力条），居中白盘（枪灰金属表圈、80 以上刻度与数字变红并带红色警示弧），亮橙针 + 深色圆帽；盘心下方 48px 速度大字与红色 KM/H（锁止档显示 P/H/N/R）。左右 3+3 布局：左 BATTERY / RANGE / POWER，右 VOLT / TRIP / CLOCK，左下白底黑字 03 拉力门牌（黄 / 红头条），右下三枚带镀铬圈的辅助灯（黄 / 黄 / 白），底部落款。放歌时表盘保持正中并缩至 90%，左侧紧凑条与右侧歌词卡为石墨黑卡并保留全部数据与歌词。SPORT 过场为 270° 扫弧 + 双横线 + 背白 / 黄色 ZEEHO SPORT。氮气为零灯柱的 270° 扩散脉冲弧、上下速度划痕，并让三枚辅助灯全亮射出光锥、指针高频抖动。7 档显式映射。",
+  "author": "MUSE",
+  "authorUrl": "https://github.com/zyfzsi/NinebotDash",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "retro",
+    "pointer",
+    "rally",
+    "gear",
+    "music",
+    "dualres"
+  ],
+  "entryFile": "RallyeTheme.swift",
+  "entry": "drawRallyeTheme",
+  "nitroEntry": "drawRallyeNitro",
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": true,
+    "navigation": false,
+    "mapBackdrop": false,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}
